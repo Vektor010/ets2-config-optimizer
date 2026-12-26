@@ -242,6 +242,10 @@ ets2-ultimate-guide/
 <summary><b>🚛 5. Volvo FH16 2012 / FH16 — Классическая мощь (750 л.с.)</b></summary>
 
 <br/>
+<div align="center">
+<img src="assets/truck-volvo-fh16-2012.jpg" width="100%" alt="Volvo FH16 2012 Blueprint"/>
+</div>
+<br/>
 
 | Узел | Что ставить | Зачем это нужно |
 | :--- | :--- | :--- |
@@ -256,6 +260,10 @@ ets2-ultimate-guide/
 <details>
 <summary><b>🇫🇷 6. Renault T — Лёгкий и манёвренный крейсер (520 л.с.)</b></summary>
 
+<br/>
+<div align="center">
+<img src="assets/truck-renault-t.jpg" width="100%" alt="Renault T Blueprint"/>
+</div>
 <br/>
 
 | Узел | Что ставить | Зачем это нужно |
@@ -290,6 +298,10 @@ ets2-ultimate-guide/
 <details>
 <summary><b>⭐ 8. Mercedes-Benz Actros 2014 — Немецкая стабильность (625 л.с.)</b></summary>
 
+<br/>
+<div align="center">
+<img src="assets/truck-actros-2014.jpg" width="100%" alt="Mercedes-Benz Actros 2014 Blueprint"/>
+</div>
 <br/>
 
 | Узел | Что ставить | Зачем это нужно |
