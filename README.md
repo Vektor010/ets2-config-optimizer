@@ -254,11 +254,20 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 
 ### One-Click Install (Windows PowerShell)
 
+1. Close **Euro Truck Simulator 2**.
+2. Open **PowerShell**, paste this command, and press **Enter** — it downloads the preset, backs up your current configs, and installs everything automatically:
+
+```powershell
+irm "https://github.com/Vektor010/ets2-ultimate-guide/releases/download/v1.0.0/ETS2-Ultimate-Config-v1.0.0.zip" -OutFile "$env:TEMP\ets2.zip"; Expand-Archive "$env:TEMP\ets2.zip" "$env:TEMP\ets2-cfg" -Force; powershell -ExecutionPolicy Bypass -File "$env:TEMP\ets2-cfg\install.ps1"
+```
+
+*(Or, if you downloaded the repository manually, right-click [`install.ps1`](install.ps1) → **Run with PowerShell**.)*
+
 ---
 
-## 🏷️ Search Tags (Topics)
+## 🏷️ Search Tags (Topics & SEO Keywords)
 
-`ets2` · `euro-truck-simulator-2` · `ets2-config` · `ets2-tuning` · `ets2-radio` · `75-percent-keyboard` · `gaming-tweaks` · `powershell` · `dx12` · `64gb-ram`
+`ets2` · `euro-truck-simulator-2` · `ets2-1-62` · `ets2-config` · `ets2-settings` · `ets2-fps` · `ets2-optimization` · `ets2-stutter-fix` · `ets2-tuning` · `ets2-physics` · `ets2-keyboard` · `ets2-radio` · `live-streams-sii` · `ets2-save-editor` · `75-percent-keyboard` · `truck-simulator` · `scs-software` · `dx12` · `rtx-5080` · `64gb-ram` · `gaming-tweaks` · `powershell` · `windows-11` · `nvidia`
 
 ---
 

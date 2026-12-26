@@ -256,11 +256,20 @@ ets2-ultimate-guide/
 
 ### Установка в 1 клик (Windows PowerShell)
 
+1. Закройте игру **Euro Truck Simulator 2**.
+2. Откройте **PowerShell** (`Win + X` → *Терминал*), вставьте команду и нажмите **Enter** — она скачает конфиги, сделает бэкап ваших старых файлов и всё установит:
+
+```powershell
+irm "https://github.com/Vektor010/ets2-ultimate-guide/releases/download/v1.0.0/ETS2-Ultimate-Config-v1.0.0.zip" -OutFile "$env:TEMP\ets2.zip"; Expand-Archive "$env:TEMP\ets2.zip" "$env:TEMP\ets2-cfg" -Force; powershell -ExecutionPolicy Bypass -File "$env:TEMP\ets2-cfg\install.ps1"
+```
+
+*(Либо, если вы скачали репозиторий вручную, нажмите правой кнопкой по [`install.ps1`](install.ps1) → **Выполнить с помощью PowerShell**.)*
+
 ---
 
-## 🏷️ Теги для поиска (Topics)
+## 🏷️ Теги для поиска (Topics & SEO Keywords)
 
-`ets2` · `euro-truck-simulator-2` · `ets2-config` · `ets2-tuning` · `ets2-radio` · `75-percent-keyboard` · `gaming-tweaks` · `powershell` · `dx12` · `64gb-ram`
+`ets2` · `euro-truck-simulator-2` · `ets2-1-62` · `ets2-config` · `ets2-settings` · `ets2-fps` · `ets2-optimization` · `ets2-stutter-fix` · `ets2-tuning` · `ets2-physics` · `ets2-keyboard` · `ets2-radio` · `live-streams-sii` · `ets2-save-editor` · `75-percent-keyboard` · `truck-simulator` · `scs-software` · `dx12` · `rtx-5080` · `64gb-ram` · `настройка-ets2` · `оптимизация-ets2` · `фпс-ets2` · `радио-ets2` · `тюнинг-ets2` · `физика-ets2` · `конфиг-ets2`
 
 ---
 
