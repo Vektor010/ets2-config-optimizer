@@ -198,6 +198,10 @@ Steering sensitivity: `c_rsteersens 0.55`, non-linearity: `c_asteersens 2.50`.
 
 ### Per-Truck Tuning Breakdown (Expandable Spoilers)
 
+> [!TIP]
+> **Universal Keyboard Tuning Formula (Works for Any Truck):**
+> **Top Engine** + **12-Speed Overdrive Gearbox with Retarder (`R`)** + **`6×4` Chassis** *(or `6×2/4` with axle lowered if `6×4` is unavailable)* + **A-Class Wet-Grip Tires** (`315/70` for cornering stability / `315/80` for top speed).
+
 Click any truck below to view the exact recommended build (**Cabin, Chassis, Engine, Gearbox + Retarder, Tires, Suspension**):
 
 <details>
