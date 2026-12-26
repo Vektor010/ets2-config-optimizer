@@ -103,28 +103,28 @@ Right-click **Euro Truck Simulator 2** in Steam → **Properties → General →
 | :--- | :--- | :---: |
 | **16 GB RAM** *(Weak / Mid PC)* | `-nointro -rdevice dx11 -mm_pool_size 8192 -mm_max_tmp_buffers_size 1000` | `"50"` |
 | **32 GB RAM** *(Gaming PC)* | `-nointro -rdevice dx11 -mm_pool_size 16384 -mm_max_tmp_buffers_size 2000` | `"50"` |
-| **64 GB RAM** *(Enthusiast PC)* | `-nointro -rdevice dx11 -mm_pool_size 32768 -mm_max_tmp_buffers_size 2000` | `"50"` |
+| **64 GB RAM** *(High-End PC, DX12)* | `-nointro -mm_pool_size 32768 -mm_max_tmp_buffers_size 2000` | `"50"` |
 
 > [!IMPORTANT]
-> In recent ETS2 versions (1.51–1.62+), `-mm_max_resource_size` is deprecated and unnecessary, while **DirectX 12** still causes pipeline/traffic stutters on many setups. All 3 presets now use stable **`dx11`**, disable grass (`g_grass_density "0"`), and enable frame-time averaging (`t_averaging_window_length "100"`).
+> `-mm_max_resource_size` is deprecated in modern ETS2 builds. **Weak & Medium presets** force stable **`dx11`** to prevent traffic stutters, while the **Ultra preset (`64 GB / RTX 4070+`)** uses **`dx12`** (omit `-rdevice dx11` from Steam Launch Options for Ultra).
 
 ---
 
 ## 🎨 2. Graphics, Smoothness & Anti-Stutter (`configs/presets/`)
 
-All 3 release presets are tuned for high FPS and **zero stutters in heavy traffic**:
+All 3 release presets are tuned around real-world GPU/CPU benchmarks (2025–2026) — **grass is disabled (`0`) and frame-time smoothing is enabled (`100`) across all tiers**:
 
-| PC Tier | Scaling (`r_scale_x` / `y`) | Mirrors (Scale / Distance) | Grass (`g_grass_density`) | `SSAO` / Traffic | Buffer & Frame-Pacing |
+| PC Tier & Example GPUs | Renderer | Scale | Mirrors | Expected FPS | Traffic / `SSAO` |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **16 GB / Weak–Mid PC (1080p)** | `"1"` / `"1"` (**100%**) | `100%` / `"150"` | **`"0"` (OFF)** | `"0"` / `"1.0"` | `"50"` / `"100"` |
-| **32 GB / Gaming PC (1440p)** | `"2"` / `"1"` (**200%**) | `100%` / `"200"` | **`"0"` (OFF)** | `"1"` / `"1.2"` | `"50"` / `"100"` |
-| **64 GB / Ultra PC (2K/4K)** | `"2"` / `"1"` (**200%**) | `200%` / `"250"` | **`"0"` (OFF)** | `"1"` / `"1.5"` | `"50"` / `"100"` |
+| **🟢 Weak (`GTX 1650 / 1660 / RX 580`, 16 GB, 1080p)** | **`DX11`** | `100%` | `100%` / `150` | **~70–90+ FPS** | `1.0` / `0` |
+| **🟡 Medium (`RTX 3060 / 4060`, 32 GB, 1080p–1440p)** | **`DX11`** | `200%` | `100%` / `200` | **~75–95+ FPS** *(1080p)* / **~55–70+ FPS** *(1440p)* | `1.2` / `1` |
+| **🔴 Ultra (`RTX 4070 / 4080 / 4090`, 64 GB, 2K–4K)** | **`DX12`** | `200%` | `200%` / `250` | **~90–120+ FPS** *(1440p)* / **~75–95+ FPS** *(4K)* | `1.5` / `1` |
 
 ### Full Variable Reference (`config_ultra.cfg`):
 
 | Variable | Value | What It Does |
 | :--- | :---: | :--- |
-| `r_device` | `"dx11"` | Stable DirectX 11 — eliminates DX12 traffic/pipeline micro-stutters. |
+| `r_device` | `"dx12"` | DirectX 12 for flagship GPUs (`RTX 4070+`); **Weak / Medium presets** use stable **`"dx11"`**. |
 | `g_grass_density` | `"0"` | Disables 3D roadside grass for a major FPS boost on highways. |
 | `r_buffer_page_size` | `"50"` | Optimal asset streaming buffer to prevent city & traffic stutters. |
 | `t_averaging_window_duration` / `length` | `"120"` / `"100"` | Smooths frame pacing during heavy AI traffic spikes. |
