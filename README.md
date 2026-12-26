@@ -158,14 +158,95 @@ Steering sensitivity: `c_rsteersens 0.55`, non-linearity: `c_asteersens 2.50`.
 
 </div>
 
-### How to Tune a Truck for Top Speed & Handling
-1. **Best Chassis (`4×2` vs `6×2` vs `8×4`):**
-   - **`4×2`** — the lightest and most agile chassis. Best acceleration, sharpest steering, and highest top speed (`170–180+ km/h` without speed limiter).
-   - **`6×2 Taglift / Midlift`** — great balance for heavier loads: lift the extra axle when empty or cruising for better turning and lower tire wear.
-   - **`8×4` / `6×4`** — only for ultra-heavy Special Transport jobs; very heavy and slow to turn at highway speeds.
-2. **Best Engines & Gearboxes:**
-   - **Fastest Flagships (2026):** **Volvo FH Aero (`780 HP`)** and **Scania S (`730–770 HP V8`)**.
-   - **Overdrive 12-Speed (`OD` / `TO`) + Retarder (`R`):** 12-speed overdrive transmissions reach top speed faster than 16-speed crawler boxes. The **Retarder** adds zero weight and zero speed penalty — it smoothly slows you down from `160+ km/h` without locking your wheels.
+### Per-Truck Tuning Breakdown (Expandable Spoilers)
+
+Click any truck below to view the exact recommended build (**Cabin, Chassis, Engine, Gearbox + Retarder, Tires, Suspension**):
+
+<details>
+<summary><b>🥇 1. Volvo FH Aero / Series 6 (2024) — Fastest Truck in 2026 (780 HP)</b></summary>
+
+<br/>
+<div align="center">
+<img src="assets/truck-volvo-fh-aero.jpg" width="100%" alt="Volvo FH Aero Blueprint"/>
+</div>
+<br/>
+
+| Part | Recommended Setup | Why |
+| :--- | :--- | :--- |
+| **Cabin** | `Aero` / `Globetrotter XL` | Best aerodynamics above 150 km/h and panoramic windshield. |
+| **Chassis** | **`4×2`** | Lowest weight, fastest acceleration, sharpest highway steering. |
+| **Engine** | `D17 780 HP` (`d17a780`) | Highest stock horsepower and torque in ETS2. |
+| **Gearbox** | `I-Shift ATO3812G R` (12-spd Overdrive + Retarder) | Hits top speed faster than 16-speed boxes; retarder brakes smoothly via `E`/`Q`. |
+| **Tires** | `315/80` (Runner / Michelin) | High grip & taller rolling circumference for top-end speed. |
+
+</details>
+
+<details>
+<summary><b>🥈 2. Scania S / R 2016 (V8) — Best Balance of Speed, Visibility & Sound (730–770 HP)</b></summary>
+
+<br/>
+<div align="center">
+<img src="assets/truck-scania-s.jpg" width="100%" alt="Scania S V8 Blueprint"/>
+</div>
+<br/>
+
+| Part | Recommended Setup | Why |
+| :--- | :--- | :--- |
+| **Cabin** | `Highline` | Elevated seating, clean mirror placement, tons of lightbar/tuning slots. |
+| **Chassis** | **`4×2`** (or `6×2/4 Midlift` with axle lifted) | Agile cornering and great stability. |
+| **Engine** | `DC16 V8 730 HP` (or `770 HP`) | Iconic V8 sound and strong hill-climbing pull. |
+| **Gearbox** | `Opticruise G33CM R` (with Retarder) | Fast shifts with zero power drop. |
+| **Tires** | `315/80` (Runner / Michelin) | Confident wet-weather grip at 25% rain. |
+
+</details>
+
+<details>
+<summary><b>🥉 3. MAN TGX (2020) — Wide Visibility & Smooth Cruise (640 HP)</b></summary>
+
+<br/>
+<div align="center">
+<img src="assets/truck-man-tgx.jpg" width="100%" alt="MAN TGX 2020 Blueprint"/>
+</div>
+<br/>
+
+| Part | Recommended Setup | Why |
+| :--- | :--- | :--- |
+| **Cabin** | `GX` (Top High Roof) | Massive windshield and clean modern digital dash. |
+| **Chassis** | **`4×2`** (or `6×2`) | Avoid `8×4` for everyday driving — it's heavy and sluggish in turns. |
+| **Engine** | `D38 640 HP` (`d3876_471`) | Top MAN powertrain for fast highway cruising. |
+| **Gearbox** | `ZF 12AS3141TO` (12-spd Overdrive; pick `R` at service) | Low cruising RPM and strong highway pull. |
+
+</details>
+
+<details>
+<summary><b>🏅 4. DAF 2021 (XG / XG+) — Digital Mirrors & Comfort (530 HP)</b></summary>
+
+<br/>
+<div align="center">
+<img src="assets/truck-daf-2021.jpg" width="100%" alt="DAF 2021 XG+ Blueprint"/>
+</div>
+<br/>
+
+| Part | Recommended Setup | Why |
+| :--- | :--- | :--- |
+| **Cabin** | `XG` / `XG+` | Digital mirror cams leave zero blind spots around the A-pillars. |
+| **Chassis** | **`4×2`** | Light, predictable keyboard handling. |
+| **Engine** | `MX-13 530 HP` (`mx13_390`) | Top engine for New Generation DAF. |
+| **Gearbox** | `ZF 12TX2421TD` (upgrade to `R` at service if desired) | Smooth long-haul shifting. |
+
+</details>
+
+<details>
+<summary><b>⚡ 5. Other Fleet Models (Volvo FH16 2012, Renault T, Iveco S-Way, Actros 2014)</b></summary>
+
+<br/>
+
+- **Volvo FH16 2012 / FH16:** `Globetrotter XL (l2h3)`, `4×2` or `6×2 Taglift`, `D16G 750 HP`, `12-spd Overdrive + Retarder`.
+- **Renault T:** `High Sleeper`, `4×2` or `6×2/4 Midlift`, `DTI 13 520 HP`, `AT2612F R`.
+- **Iveco S-Way:** `AS`, `4×2`, `XC13 580 HP`, `ZF 12TX2860TD`.
+- **Mercedes-Benz Actros 2014:** `GigaSpace`, `4×2`, `1863 (625 HP)`, `12-spd Retarder`.
+
+</details>
 3. **How to Keep Your Company Profitable (AI Drivers & Coaches):**
    - **Max Driver Skills:** Focus on `Long Distance`, `High-Value`, `Fragile`, `Just-in-Time`, and `ADR` so drivers never lose money on wages/tolls.
    - **Don't Lock AI Drivers to Specialized Trailers:** Leave AI trucks without personal trailers so they always find profitable return cargo in both directions.
