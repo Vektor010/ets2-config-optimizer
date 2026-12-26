@@ -299,7 +299,7 @@ ets2-config-optimizer/
 </details>
 
 <details>
-<summary><b>🇫🇷 6. Renault T — Лёгкий и манёвренный крейсер (520 л.с.)</b></summary>
+<summary><b>🚛 6. Renault T — Лёгкий и манёвренный крейсер (520 л.с.)</b></summary>
 
 <br/>
 <div align="center">
@@ -318,7 +318,7 @@ ets2-config-optimizer/
 </details>
 
 <details>
-<summary><b>🇮🇹 7. Iveco S-Way — Современный аеро-тягач (580 л.с.)</b></summary>
+<summary><b>🚛 7. Iveco S-Way — Современный аеро-тягач (580 л.с.)</b></summary>
 
 <br/>
 <div align="center">
@@ -337,7 +337,7 @@ ets2-config-optimizer/
 </details>
 
 <details>
-<summary><b>⭐ 8. Mercedes-Benz Actros 2014 — Немецкая стабильность (625 л.с.)</b></summary>
+<summary><b>🚛 8. Mercedes-Benz Actros 2014 — Немецкая стабильность (625 л.с.)</b></summary>
 
 <br/>
 <div align="center">

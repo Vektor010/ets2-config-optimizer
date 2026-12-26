@@ -291,7 +291,7 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 </details>
 
 <details>
-<summary><b>🇫🇷 6. Renault T — Agile Highway Cruiser (520 HP)</b></summary>
+<summary><b>🚛 6. Renault T — Agile Highway Cruiser (520 HP)</b></summary>
 
 <br/>
 <div align="center">
@@ -310,7 +310,7 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 </details>
 
 <details>
-<summary><b>🇮🇹 7. Iveco S-Way — Modern Aero Cruiser (580 HP)</b></summary>
+<summary><b>🚛 7. Iveco S-Way — Modern Aero Cruiser (580 HP)</b></summary>
 
 <br/>
 <div align="center">
@@ -329,7 +329,7 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 </details>
 
 <details>
-<summary><b>⭐ 8. Mercedes-Benz Actros 2014 — German Stability (625 HP)</b></summary>
+<summary><b>🚛 8. Mercedes-Benz Actros 2014 — German Stability (625 HP)</b></summary>
 
 <br/>
 
