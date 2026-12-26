@@ -19,12 +19,25 @@
 
 ---
 
-## 🚀 Быстрый запуск (одной командой)
+## 🚀 Быстрый запуск (одной командой — выберите ваш ПК)
 
-Закройте **Euro Truck Simulator 2**, откройте **PowerShell**, вставьте эту строку и нажмите **Enter** — она скачает **`v1.0.0`**, автоматически сделает резервную копию ваших старых файлов и установит готовый пресет:
+В каждом релизе уже лежит **готовый очищенный профиль `NexCorePC`** (389 городов, 237 гаражей, 355 водителей, `1.99 млрд`, парк с ретардерами), **38 радиостанций** и **раскладка под 75% клавиатуру** — отличаются только настройки графики и стриминга под мощность вашего ПК.
 
+Закройте **Euro Truck Simulator 2**, откройте **PowerShell** (`Win + X` → *Терминал*) и вставьте команду под ваш ПК *(скрипт сам сделает бэкап ваших старых файлов)*:
+
+- **1️⃣ Слабый / Средний ПК (16 ГБ ОЗУ, FullHD, 100% масштаб, DX11):**
 ```powershell
-irm "https://github.com/Vektor010/ets2-config-optimizer/releases/download/v1.0.0/ETS2-Ultimate-Config-v1.0.0.zip" -OutFile "$env:TEMP\ets2.zip"; Expand-Archive "$env:TEMP\ets2.zip" "$env:TEMP\ets2-cfg" -Force; powershell -ExecutionPolicy Bypass -File "$env:TEMP\ets2-cfg\install.ps1"
+irm "https://github.com/Vektor010/ets2-config-optimizer/releases/download/v1.0.0/ETS2-NexCorePC-1-Weak-PC.zip" -OutFile "$env:TEMP\ets2.zip"; Expand-Archive "$env:TEMP\ets2.zip" "$env:TEMP\ets2-cfg" -Force; powershell -ExecutionPolicy Bypass -File "$env:TEMP\ets2-cfg\install.ps1"
+```
+
+- **2️⃣ Средний / Игровой ПК (32 ГБ ОЗУ, 2K, 200% масштаб, DX11):**
+```powershell
+irm "https://github.com/Vektor010/ets2-config-optimizer/releases/download/v1.0.0/ETS2-NexCorePC-2-Medium-PC.zip" -OutFile "$env:TEMP\ets2.zip"; Expand-Archive "$env:TEMP\ets2.zip" "$env:TEMP\ets2-cfg" -Force; powershell -ExecutionPolicy Bypass -File "$env:TEMP\ets2-cfg\install.ps1"
+```
+
+- **3️⃣ Мощный / Топовый ПК (64 ГБ ОЗУ, 2K/4K, 400% масштаб, дальность 600, DX12):**
+```powershell
+irm "https://github.com/Vektor010/ets2-config-optimizer/releases/download/v1.0.0/ETS2-NexCorePC-3-Ultra-PC.zip" -OutFile "$env:TEMP\ets2.zip"; Expand-Archive "$env:TEMP\ets2.zip" "$env:TEMP\ets2-cfg" -Force; powershell -ExecutionPolicy Bypass -File "$env:TEMP\ets2-cfg\install.ps1"
 ```
 
 ---
