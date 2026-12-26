@@ -220,7 +220,7 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 </details>
 
 <details>
-<summary><b>🥈 2. Scania S / R 2016 (V8) — Best Balance of Speed, Visibility & Sound (730–770 HP)</b></summary>
+<summary><b>🥈 2. Scania S / R 2016 (V8) — Best Balance of Speed, Visibility & Sound (770 HP)</b></summary>
 
 <br/>
 <div align="center">
@@ -232,7 +232,7 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 | :--- | :--- | :--- |
 | **Cabin** | `Highline` | Elevated seating, clean mirror placement, tons of lightbar/tuning slots. |
 | **Chassis** | **`6×4`** (or `6×2/4` with axle lowered on highways) | Confident traction at 180+ km/h without rear-end twitchiness. |
-| **Engine** | `DC16 V8 730 HP` (or `770 HP`) | Iconic V8 sound and strong hill-climbing pull. |
+| **Engine** | `DC16 V8 770 HP` (or `730 HP` at lower level) | Iconic V8 sound and Scania's highest vanilla torque & power. |
 | **Gearbox** | `Opticruise G33CM R` (with Retarder) | Fast shifts with zero power drop. |
 | **Tires** | `315/80` (Runner / Michelin) | Confident wet-weather grip at 25% rain. |
 
@@ -252,7 +252,7 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 | **Cabin** | `GX` (Top High Roof) | Massive windshield and clean modern digital dash. |
 | **Chassis** | **`6×4`** (for stability) or `4×2` | `6×4` plants the truck on hills and corners; avoid `8×4` for everyday driving — it's too heavy. |
 | **Engine** | `D38 640 HP` (`d3876_471`) | Top MAN powertrain for fast highway cruising. |
-| **Gearbox** | `ZF 12AS3141TO` (12-spd Overdrive; pick `R` at service) | Low cruising RPM and strong highway pull. |
+| **Gearbox** | `ZF 12AS3141TO R` (12-spd Overdrive **+ Retarder**) | Low cruising RPM and safe braking with retarder keys `E`/`Q`. |
 
 </details>
 
@@ -270,7 +270,7 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 | **Cabin** | `XG` / `XG+` | Digital mirror cams leave zero blind spots around the A-pillars. |
 | **Chassis** | **`6×4`** (or `4×2`) | `6×4` delivers maximum grip and stability; `4×2` if you prefer larger fuel tanks. |
 | **Engine** | `MX-13 530 HP` (`mx13_390`) | Top engine for New Generation DAF. |
-| **Gearbox** | `ZF 12TX2421TD` (upgrade to `R` at service if desired) | Smooth long-haul shifting. |
+| **Gearbox** | `ZF 12TX2421TD` (**+ Retarder `R` variant**) | Smooth long-haul gearbox — always pick the retarder variant for high speed. |
 
 </details>
 
@@ -288,7 +288,7 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 | **Cabin** | `Globetrotter XL (l2h3)` | Spacious high-roof cab with great visibility. |
 | **Chassis** | **`6×4`** (or `4×2` for pure highway) | Twin drive axles hold the road and prevent tipping in high-speed corners. |
 | **Engine** | `D16G 750 HP` (`d16g750`) | Top engine for classic FH16. |
-| **Gearbox** | `12-spd Overdrive + Retarder` (`12_speed_ret_over` / `ato3512f_r_aso`) | Fast highway pull with smooth retarder braking. |
+| **Gearbox** | `I-Shift ATO3512D R` (`12_speed_ret_over`, `3.08` diff) | Best 12-spd Overdrive highway gearbox (use `ATO3512F R + ASO-ULC` `3.40` only for heavy haulage). |
 | **Tires** | `315/80` (Runner / Michelin) | Reliable high-speed grip. |
 
 </details>
@@ -305,7 +305,7 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 | Part | Recommended Setup | Why |
 | :--- | :--- | :--- |
 | **Cabin** | `High Sleeper` | Flat floor, high roof, clean city visibility. |
-| **Chassis** | **`6×4`** (or `4×2`) | Planted, predictable keyboard handling without steering mid-axles. |
+| **Chassis** | **`4×2`** (or `6×2/4 Midlift` with axle lowered on highways) | Vanilla Renault T has no `6×4` chassis: `4×2` gives top speed, `6×2/4` helps in tight yards. |
 | **Engine** | `DTI 13 520 HP` (`dti13_520`) | Top Renault T powertrain. |
 | **Gearbox** | `AT2612F R` (`at2612fr`, with Retarder) | 12-speed automated box with retarder. |
 | **Tires** | `315/80` | Confident wet-weather braking. |
@@ -324,9 +324,9 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 | Part | Recommended Setup | Why |
 | :--- | :--- | :--- |
 | **Cabin** | `AS` (Active Space) | Modern aerodynamic flagship cab. |
-| **Chassis** | **`6×4`** (or `4×2`) | Maximum highway stability and hill-climb traction with heavy loads. |
+| **Chassis** | **`4×2`** (or `6×2/4 Midlift` where available) | Vanilla Iveco S-Way has no `6×4` chassis — `4×2` gives lowest weight and fastest acceleration. |
 | **Engine** | `XC13 580 HP` (`xc13_580hp`) | Top engine for S-Way. |
-| **Gearbox** | `ZF 12TX2860TD` (pick `R` at service if desired) | Smooth 12-speed automated shifting. |
+| **Gearbox** | `ZF 12TX2860TD` (**+ Retarder variant**) | 12-speed automatic built for fast acceleration and safe retarder braking. |
 | **Tires** | `315/80` | Stable above 150 km/h. |
 
 </details>
