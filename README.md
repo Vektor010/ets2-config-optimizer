@@ -150,7 +150,7 @@ Steering sensitivity: `c_rsteersens 0.55`, non-linearity: `c_asteersens 2.50`.
 
 ---
 
-## 🚛 6. Fleet Showcase & Manual Install
+## 🚛 6. Truck Tuning & Company Economy Guide (For Beginners)
 
 <div align="center">
 
@@ -158,8 +158,20 @@ Steering sensitivity: `c_rsteersens 0.55`, non-linearity: `c_asteersens 2.50`.
 
 </div>
 
-1. Close **Euro Truck Simulator 2**.
-2. Right-click [`install.ps1`](install.ps1) → **Run with PowerShell** (automatically creates a timestamped backup before copying).
+### How to Tune a Truck for Top Speed & Handling
+1. **Best Chassis (`4×2` vs `6×2` vs `8×4`):**
+   - **`4×2`** — the lightest and most agile chassis. Best acceleration, sharpest steering, and highest top speed (`170–180+ km/h` without speed limiter).
+   - **`6×2 Taglift / Midlift`** — great balance for heavier loads: lift the extra axle when empty or cruising for better turning and lower tire wear.
+   - **`8×4` / `6×4`** — only for ultra-heavy Special Transport jobs; very heavy and slow to turn at highway speeds.
+2. **Best Engines & Gearboxes:**
+   - **Fastest Flagships (2026):** **Volvo FH Aero (`780 HP`)** and **Scania S (`730–770 HP V8`)**.
+   - **Overdrive 12-Speed (`OD` / `TO`) + Retarder (`R`):** 12-speed overdrive transmissions reach top speed faster than 16-speed crawler boxes. The **Retarder** adds zero weight and zero speed penalty — it smoothly slows you down from `160+ km/h` without locking your wheels.
+3. **How to Keep Your Company Profitable (AI Drivers & Coaches):**
+   - **Max Driver Skills:** Focus on `Long Distance`, `High-Value`, `Fragile`, `Just-in-Time`, and `ADR` so drivers never lose money on wages/tolls.
+   - **Don't Lock AI Drivers to Specialized Trailers:** Leave AI trucks without personal trailers so they always find profitable return cargo in both directions.
+   - **Coaches DLC (2026):** Bus/coach profits depend on `bus_experience_points`, smooth driving (passenger comfort), and sticking to the timetable.
+
+### One-Click Install (Windows PowerShell)
 
 ---
 
