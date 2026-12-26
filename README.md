@@ -337,6 +337,9 @@ irm "https://github.com/Vektor010/ets2-config-optimizer/releases/download/v1.0.0
 
 *(Or, if you downloaded the repository manually, right-click [`install.ps1`](install.ps1) → **Run with PowerShell**.)*
 
+> [!TIP]
+> **If your profile uses Steam Cloud:** before installing, open **Edit Profile** in the game's main menu and **uncheck "Use Steam Cloud"** (otherwise Steam Cloud may overwrite your new physics and keyboard settings with the old ones). Alternatively, copy `configs/profile/` manually into `Steam\userdata\<Your_ID>\227300\remote\profiles\<Profile_ID>\`.
+
 ---
 
 ## ❓ Troubleshooting & FAQ
