@@ -270,6 +270,10 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 <summary><b>🇮🇹 7. Iveco S-Way — Modern Aero Cruiser (580 HP)</b></summary>
 
 <br/>
+<div align="center">
+<img src="assets/truck-iveco-sway.jpg" width="100%" alt="Iveco S-Way Blueprint"/>
+</div>
+<br/>
 
 | Part | Recommended Setup | Why |
 | :--- | :--- | :--- |

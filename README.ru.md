@@ -272,6 +272,10 @@ ets2-ultimate-guide/
 <summary><b>🇮🇹 7. Iveco S-Way — Современный аеро-тягач (580 л.с.)</b></summary>
 
 <br/>
+<div align="center">
+<img src="assets/truck-iveco-sway.jpg" width="100%" alt="Iveco S-Way Blueprint"/>
+</div>
+<br/>
 
 | Узел | Что ставить | Зачем это нужно |
 | :--- | :--- | :--- |
