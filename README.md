@@ -101,42 +101,42 @@ Right-click **Euro Truck Simulator 2** in Steam → **Properties → General →
 
 | System RAM | Launch Options String | Streaming Buffer (`r_buffer_page_size`) |
 | :--- | :--- | :---: |
-| **16 GB RAM** *(Mid-Range PC)* | `-nointro -mm_pool_size 8000 -mm_max_resource_size 90 -mm_max_tmp_buffers_size 1000` | `"30"` |
-| **32 GB RAM** *(Gaming PC)* | `-nointro -mm_pool_size 16000 -mm_max_resource_size 90 -mm_max_tmp_buffers_size 1000` | `"40"`–`"50"` |
-| **64 GB RAM** *(Enthusiast PC)* | `-nointro -mm_pool_size 32000 -mm_max_resource_size 90 -mm_max_tmp_buffers_size 1000` | `"60"` |
+| **16 GB RAM** *(Weak / Mid PC)* | `-nointro -rdevice dx11 -mm_pool_size 8192 -mm_max_tmp_buffers_size 1000` | `"50"` |
+| **32 GB RAM** *(Gaming PC)* | `-nointro -rdevice dx11 -mm_pool_size 16384 -mm_max_tmp_buffers_size 2000` | `"50"` |
+| **64 GB RAM** *(Enthusiast PC)* | `-nointro -rdevice dx11 -mm_pool_size 32768 -mm_max_tmp_buffers_size 2000` | `"50"` |
 
 > [!IMPORTANT]
-> When testing **DirectX 12** (`r_device "dx12"`), do **not** add `-rdevice dx11` to Steam Launch Options, otherwise Steam forces DX11. For older GPUs or mods, `"dx11"` is the most stable choice.
+> In recent ETS2 versions (1.51–1.62+), `-mm_max_resource_size` is deprecated and unnecessary, while **DirectX 12** still causes pipeline/traffic stutters on many setups. All 3 presets now use stable **`dx11`**, disable grass (`g_grass_density "0"`), and enable frame-time averaging (`t_averaging_window_length "100"`).
 
 ---
 
-## 🎨 2. Graphics, Smoothness & Draw Distance (`configs/global/config.cfg`)
+## 🎨 2. Graphics, Smoothness & Anti-Stutter (`configs/presets/`)
 
-The included `config.cfg` uses high-end settings (**400% scaling**, extended draw distance). Adjust these 4 lines to match your GPU tier:
+All 3 release presets are tuned for high FPS and **zero stutters in heavy traffic**:
 
-| PC Tier | Scaling (`r_scale_x` / `r_scale_y`) | Mirror Distance (`r_mirror_view_distance`) | LOD Factors (`g_lod_factor_*`) | Buffer (`r_buffer_page_size`) |
-| :--- | :---: | :---: | :---: | :---: |
-| **16 GB / Mid GPU (1080p)** | `"1"` / `"1"` (**100%**) or `"1"` / `"2"` (**200%**) | `"200"`–`"300"` | `"1.0"` | `"30"` |
-| **32 GB / Upper-Mid GPU (1440p)** | `"1"` / `"2"` (**200%**) or `"1.5"` / `"2"` (**300%**) | `"400"` | `"1.5"` | `"40"`–`"50"` |
-| **64 GB / Flagship GPU (2K/4K)** | `"2"` / `"2"` (**400%**) | `"600"` | `"2.0"` | `"60"` |
+| PC Tier | Scaling (`r_scale_x` / `y`) | Mirrors (Scale / Distance) | Grass (`g_grass_density`) | `SSAO` / Traffic | Buffer & Frame-Pacing |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **16 GB / Weak–Mid PC (1080p)** | `"1"` / `"1"` (**100%**) | `100%` / `"150"` | **`"0"` (OFF)** | `"0"` / `"1.0"` | `"50"` / `"100"` |
+| **32 GB / Gaming PC (1440p)** | `"2"` / `"1"` (**200%**) | `100%` / `"200"` | **`"0"` (OFF)** | `"1"` / `"1.2"` | `"50"` / `"100"` |
+| **64 GB / Ultra PC (2K/4K)** | `"2"` / `"1"` (**200%**) | `200%` / `"250"` | **`"0"` (OFF)** | `"1"` / `"1.5"` | `"50"` / `"100"` |
 
-### Full Variable Reference:
+### Full Variable Reference (`config_ultra.cfg`):
 
 | Variable | Value | What It Does |
 | :--- | :---: | :--- |
-| `r_device` | `"dx12"` | Experimental DirectX 12 (SM60). Switch back to `"dx11"` if you encounter instability. |
-| `r_buffer_page_size` | `"60"` | Expands asset streaming buffer to eliminate city & convoy micro-stutters. |
-| `t_averaging_window_length` | `"0"` | Disables frame-time averaging for tighter frame pacing. |
-| `r_scale_x` / `r_scale_y` | `"2"` / `"2"` | **400%** render scaling for razor-sharp 2K clarity. |
-| `r_mirror_view_distance` | `"600"` | Extended mirror draw distance (default `400`). |
-| `g_lod_factor_traffic` | `"2.0"` | Keeps AI traffic detailed at much longer distances. |
-| `g_lod_factor_parked` | `"2.0"` | Prevents parked vehicles from turning into low-poly boxes afar. |
-| `g_lod_factor_pedestrian` | `"2.0"` | Doubles pedestrian draw distance. |
-| `g_light_distance_factor` / `g_light_span_factor` | `"2"` / `"2"` | Headlights, streetlamps, and traffic lights visible twice as far. |
+| `r_device` | `"dx11"` | Stable DirectX 11 — eliminates DX12 traffic/pipeline micro-stutters. |
+| `g_grass_density` | `"0"` | Disables 3D roadside grass for a major FPS boost on highways. |
+| `r_buffer_page_size` | `"50"` | Optimal asset streaming buffer to prevent city & traffic stutters. |
+| `t_averaging_window_duration` / `length` | `"120"` / `"100"` | Smooths frame pacing during heavy AI traffic spikes. |
+| `r_scale_x` / `r_scale_y` | `"2"` / `"1"` | **200%** render scaling — crisp TAA image with high FPS. |
+| `r_mirror_view_distance` | `"250"` | Balanced mirror draw distance that saves GPU/CPU cycles in cities. |
+| `g_lod_factor_traffic` / `parked` | `"1.0"` / `"1.0"` | Keeps single-core CPU traffic load under control. |
+| `g_lod_factor_pedestrian` | `"2.0"` | Comfortable pedestrian draw distance in cities. |
+| `g_light_distance_factor` / `g_light_span_factor` | `"1"` / `"1"` | Standard headlight & streetlamp range without night FPS drops. |
 | `r_color_saturation` | `"1.12"` | Richer sky, sunset, and paint colors with zero FPS loss. |
 | `r_dof` / `g_bloom` | `"0"` / `"0.35"` | Removes distant depth-of-field blur and excessive headlight glare. |
 | `r_vsync` | `"0"` | Lower input latency (FPS cap `300`). |
-| `g_traffic` | `"3.0"` | Dense, lively highway traffic. |
+| `g_traffic` | `"1.5"` | Lively traffic without CPU bottlenecks (`1.0` / `1.2` / `1.5` across tiers). |
 | `g_developer` / `g_console` | `"1"` / `"1"` | Enables developer console (`~`) and freecam (`0`, teleport `F9`). |
 | `g_convoy_allow_load` / `g_max_convoy_size` | `"1"` / `"128"` | Enables 128-player Convoy support. |
 | `g_save_format` | `"2"` | Writes new saves in plain-text format. |
