@@ -336,6 +336,8 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 
 <br/>
 
+<img src="assets/truck-actros-2014-en.jpg" width="100%" alt="Mercedes-Benz Actros 2014 Blueprint"/>
+
 | Part | Recommended Setup | Why |
 | :--- | :--- | :--- |
 | **Cabin** | `GigaSpace` | Largest and tallest Actros cab. |
