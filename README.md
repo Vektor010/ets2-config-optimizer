@@ -391,10 +391,8 @@ irm "https://github.com/Vektor010/ets2-config-optimizer/releases/download/v1.0.0
 [![Steam](https://img.shields.io/badge/Steam-159rus-080D18?style=for-the-badge&logo=steam&logoColor=A78BFA)](https://steamcommunity.com/id/159rus/)
 [![GitHub](https://img.shields.io/badge/GitHub-Vektor010-080D18?style=for-the-badge&logo=github&logoColor=42DDF5)](https://github.com/Vektor010)
 
-**⭐ Found this preset or savegame useful? Click `⭐ Star` at the top-right of this page!**  
-*Starring keeps the optimizer saved in your GitHub bookmarks for future Windows/ETS2 reinstalls, helps other truckers find a clean zero-mod setup, and motivates new radio streams, truck blueprints, and updates.*
-
-**💬 Questions, feedback & updates — join our [Telegram @nexcorepc](https://t.me/nexcorepc/) community!**
+**⭐ Found this useful? Hit `Star` at the top right to bookmark it and support future updates!**  
+*Updates & feedback — [Telegram @nexcorepc](https://t.me/nexcorepc/)*
 
 </div>
 

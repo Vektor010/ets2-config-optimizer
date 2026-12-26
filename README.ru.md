@@ -403,10 +403,8 @@ irm "https://github.com/Vektor010/ets2-config-optimizer/releases/download/v1.0.0
 [![Steam](https://img.shields.io/badge/Steam-159rus-080D18?style=for-the-badge&logo=steam&logoColor=A78BFA)](https://steamcommunity.com/id/159rus/)
 [![GitHub](https://img.shields.io/badge/GitHub-Vektor010-080D18?style=for-the-badge&logo=github&logoColor=42DDF5)](https://github.com/Vektor010)
 
-**⭐ Понравилась сборка или помог готовый сейв? Нажмите `⭐ Star` в правом верхнем углу страницы!**  
-*Это сохранит пресет в ваши закладки (не потеряете после переустановки Windows), поможет другим игрокам ETS2 найти рабочие настройки без вирусов и модов и даст мотивацию добавлять новые радиостанции, чертежи и обновления.*
-
-**💬 Вопросы, идеи и обновления — в нашем [Telegram-сообществе @nexcorepc](https://t.me/nexcorepc/)!**
+**⭐ Понравилась сборка? Нажмите `Star` вверху справа — сохраните в закладки и поддержите выходы обновлений!**  
+*Вопросы и обновления — в [Telegram @nexcorepc](https://t.me/nexcorepc/)*
 
 </div>
 
