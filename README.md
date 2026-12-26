@@ -11,7 +11,7 @@
 
 [![English](https://img.shields.io/badge/Language-English-42DDF5?style=for-the-badge&labelColor=080D18)](README.md)
 [![Русский](https://img.shields.io/badge/Язык-Русский-A78BFA?style=for-the-badge&labelColor=080D18)](README.ru.md)
-[![Release](https://img.shields.io/github/v/release/Vektor010/ets2-ultimate-guide?style=for-the-badge&color=43D9A3&labelColor=080D18)](https://github.com/Vektor010/ets2-ultimate-guide/releases/latest)
+[![Release](https://img.shields.io/github/v/release/Vektor010/ets2-config-optimizer?style=for-the-badge&color=43D9A3&labelColor=080D18)](https://github.com/Vektor010/ets2-config-optimizer/releases/latest)
 [![ETS2](https://img.shields.io/badge/ETS2-Zero_Mod_Preset-568CFF?style=for-the-badge&labelColor=080D18)](#-quick-launch-one-command-for-everyone)
 [![License: MIT](https://img.shields.io/badge/License-MIT-568CFF?style=for-the-badge&labelColor=080D18)](LICENSE)
 
@@ -24,7 +24,7 @@
 Close **Euro Truck Simulator 2**, open **PowerShell**, paste this line, and press **Enter** — it downloads **`v1.0.0`**, backs up your current configs automatically, and installs the full preset:
 
 ```powershell
-irm "https://github.com/Vektor010/ets2-ultimate-guide/releases/download/v1.0.0/ETS2-Ultimate-Config-v1.0.0.zip" -OutFile "$env:TEMP\ets2.zip"; Expand-Archive "$env:TEMP\ets2.zip" "$env:TEMP\ets2-cfg" -Force; powershell -ExecutionPolicy Bypass -File "$env:TEMP\ets2-cfg\install.ps1"
+irm "https://github.com/Vektor010/ets2-config-optimizer/releases/download/v1.0.0/ETS2-Ultimate-Config-v1.0.0.zip" -OutFile "$env:TEMP\ets2.zip"; Expand-Archive "$env:TEMP\ets2.zip" "$env:TEMP\ets2-cfg" -Force; powershell -ExecutionPolicy Bypass -File "$env:TEMP\ets2-cfg\install.ps1"
 ```
 
 ---
@@ -42,7 +42,7 @@ irm "https://github.com/Vektor010/ets2-ultimate-guide/releases/download/v1.0.0/E
 ## 📁 Repository Structure
 
 ```text
-ets2-ultimate-guide/
+ets2-config-optimizer/
 ├── README.md                          # English documentation
 ├── README.ru.md                       # Русская документация
 ├── LICENSE                            # MIT License
@@ -332,10 +332,19 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 2. Open **PowerShell**, paste this command, and press **Enter** — it downloads the preset, backs up your current configs, and installs everything automatically:
 
 ```powershell
-irm "https://github.com/Vektor010/ets2-ultimate-guide/releases/download/v1.0.0/ETS2-Ultimate-Config-v1.0.0.zip" -OutFile "$env:TEMP\ets2.zip"; Expand-Archive "$env:TEMP\ets2.zip" "$env:TEMP\ets2-cfg" -Force; powershell -ExecutionPolicy Bypass -File "$env:TEMP\ets2-cfg\install.ps1"
+irm "https://github.com/Vektor010/ets2-config-optimizer/releases/download/v1.0.0/ETS2-Ultimate-Config-v1.0.0.zip" -OutFile "$env:TEMP\ets2.zip"; Expand-Archive "$env:TEMP\ets2.zip" "$env:TEMP\ets2-cfg" -Force; powershell -ExecutionPolicy Bypass -File "$env:TEMP\ets2-cfg\install.ps1"
 ```
 
 *(Or, if you downloaded the repository manually, right-click [`install.ps1`](install.ps1) → **Run with PowerShell**.)*
+
+---
+
+## ❓ Troubleshooting & FAQ
+
+- **Stuttering in cities or heavy traffic:** verify `-mm_pool_size` is set to half your RAM in MB in Steam Launch Options, and `r_buffer_page_size` is `"30"`–`"60"` with `t_averaging_window_length "0"` in `config.cfg`.
+- **Crashes or artifacts on DirectX 12:** change `uset r_device "dx12"` back to `uset r_device "dx11"` in `config.cfg`.
+- **Truck tips over on keyboard steering:** make sure you installed `configs/profile/` (`g_truck_stability "0.85"`, `g_trailer_stability "0.85"`, `c_asteersens 2.500000`).
+- **Radio stations not playing:** in the in-game Radio screen, do **not** click *"Update From Internet"* (it overwrites `live_streams.sii`). Simply pick a station from the list or cycle with `PgUp` / `PgDn`.
 
 ---
 
@@ -352,7 +361,7 @@ irm "https://github.com/Vektor010/ets2-ultimate-guide/releases/download/v1.0.0/E
 [![Steam](https://img.shields.io/badge/Steam-159rus-080D18?style=for-the-badge&logo=steam&logoColor=A78BFA)](https://steamcommunity.com/id/159rus/)
 [![GitHub](https://img.shields.io/badge/GitHub-Vektor010-080D18?style=for-the-badge&logo=github&logoColor=42DDF5)](https://github.com/Vektor010)
 
-**⭐ If this repository helped your setup — drop a [Star](https://github.com/Vektor010/ets2-ultimate-guide/stargazers) and join our [Telegram](https://t.me/nexcorepc/) community!**
+**⭐ If this repository helped your setup — drop a [Star](https://github.com/Vektor010/ets2-config-optimizer/stargazers) and join our [Telegram](https://t.me/nexcorepc/) community!**
 
 </div>
 
