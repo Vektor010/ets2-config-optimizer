@@ -166,10 +166,6 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 <summary><b>🥇 1. Volvo FH Aero / Series 6 (2024) — Fastest Truck in 2026 (780 HP)</b></summary>
 
 <br/>
-<div align="center">
-<img src="assets/truck-volvo-fh-aero.jpg" width="100%" alt="Volvo FH Aero Blueprint"/>
-</div>
-<br/>
 
 | Part | Recommended Setup | Why |
 | :--- | :--- | :--- |
@@ -184,10 +180,6 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 <details>
 <summary><b>🥈 2. Scania S / R 2016 (V8) — Best Balance of Speed, Visibility & Sound (730–770 HP)</b></summary>
 
-<br/>
-<div align="center">
-<img src="assets/truck-scania-s.jpg" width="100%" alt="Scania S V8 Blueprint"/>
-</div>
 <br/>
 
 | Part | Recommended Setup | Why |
@@ -204,10 +196,6 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 <summary><b>🥉 3. MAN TGX (2020) — Wide Visibility & Smooth Cruise (640 HP)</b></summary>
 
 <br/>
-<div align="center">
-<img src="assets/truck-man-tgx.jpg" width="100%" alt="MAN TGX 2020 Blueprint"/>
-</div>
-<br/>
 
 | Part | Recommended Setup | Why |
 | :--- | :--- | :--- |
@@ -221,10 +209,6 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 <details>
 <summary><b>🏅 4. DAF 2021 (XG / XG+) — Digital Mirrors & Comfort (530 HP)</b></summary>
 
-<br/>
-<div align="center">
-<img src="assets/truck-daf-2021.jpg" width="100%" alt="DAF 2021 XG+ Blueprint"/>
-</div>
 <br/>
 
 | Part | Recommended Setup | Why |
@@ -269,10 +253,6 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 <details>
 <summary><b>🇮🇹 7. Iveco S-Way — Modern Aero Cruiser (580 HP)</b></summary>
 
-<br/>
-<div align="center">
-<img src="assets/truck-iveco-sway.jpg" width="100%" alt="Iveco S-Way Blueprint"/>
-</div>
 <br/>
 
 | Part | Recommended Setup | Why |
