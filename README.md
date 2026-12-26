@@ -237,14 +237,62 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 </details>
 
 <details>
-<summary><b>⚡ 5. Other Fleet Models (Volvo FH16 2012, Renault T, Iveco S-Way, Actros 2014)</b></summary>
+<summary><b>🚛 5. Volvo FH16 2012 / FH16 — Classic Heavy Power (750 HP)</b></summary>
 
 <br/>
 
-- **Volvo FH16 2012 / FH16:** `Globetrotter XL (l2h3)`, `4×2` or `6×2 Taglift`, `D16G 750 HP`, `12-spd Overdrive + Retarder`.
-- **Renault T:** `High Sleeper`, `4×2` or `6×2/4 Midlift`, `DTI 13 520 HP`, `AT2612F R`.
-- **Iveco S-Way:** `AS`, `4×2`, `XC13 580 HP`, `ZF 12TX2860TD`.
-- **Mercedes-Benz Actros 2014:** `GigaSpace`, `4×2`, `1863 (625 HP)`, `12-spd Retarder`.
+| Part | Recommended Setup | Why |
+| :--- | :--- | :--- |
+| **Cabin** | `Globetrotter XL (l2h3)` | Spacious high-roof cab with great visibility. |
+| **Chassis** | **`4×2`** (or `6×2 Taglift`) | `4×2` for top speed, `Taglift` for versatility. |
+| **Engine** | `D16G 750 HP` (`d16g750`) | Top engine for classic FH16. |
+| **Gearbox** | `12-spd Overdrive + Retarder` (`12_speed_ret_over` / `ato3512f_r_aso`) | Fast highway pull with smooth retarder braking. |
+| **Tires** | `315/80` (Runner / Michelin) | Reliable high-speed grip. |
+
+</details>
+
+<details>
+<summary><b>🇫🇷 6. Renault T — Agile Highway Cruiser (520 HP)</b></summary>
+
+<br/>
+
+| Part | Recommended Setup | Why |
+| :--- | :--- | :--- |
+| **Cabin** | `High Sleeper` | Flat floor, high roof, clean city visibility. |
+| **Chassis** | **`4×2`** (or `6×2/4 Midlift`) | Very responsive keyboard steering. |
+| **Engine** | `DTI 13 520 HP` (`dti13_520`) | Top Renault T powertrain. |
+| **Gearbox** | `AT2612F R` (`at2612fr`, with Retarder) | 12-speed automated box with retarder. |
+| **Tires** | `315/80` | Confident wet-weather braking. |
+
+</details>
+
+<details>
+<summary><b>🇮🇹 7. Iveco S-Way — Modern Aero Cruiser (580 HP)</b></summary>
+
+<br/>
+
+| Part | Recommended Setup | Why |
+| :--- | :--- | :--- |
+| **Cabin** | `AS` (Active Space) | Modern aerodynamic flagship cab. |
+| **Chassis** | **`4×2`** | Lightweight and nimble on highways. |
+| **Engine** | `XC13 580 HP` (`xc13_580hp`) | Top engine for S-Way. |
+| **Gearbox** | `ZF 12TX2860TD` (pick `R` at service if desired) | Smooth 12-speed automated shifting. |
+| **Tires** | `315/80` | Stable above 150 km/h. |
+
+</details>
+
+<details>
+<summary><b>⭐ 8. Mercedes-Benz Actros 2014 — German Stability (625 HP)</b></summary>
+
+<br/>
+
+| Part | Recommended Setup | Why |
+| :--- | :--- | :--- |
+| **Cabin** | `GigaSpace` | Largest and tallest Actros cab. |
+| **Chassis** | **`4×2`** | Best weight-to-speed ratio. |
+| **Engine** | `1863 (625 HP)` (`engine_1863`) | Top Actros 2014 engine. |
+| **Gearbox** | `12-spd Retarder` (`12_speed_ret`) | Dependable 12-speed box with built-in retarder. |
+| **Tires** | `315/80` | Predictable cornering and stopping. |
 
 </details>
 3. **How to Keep Your Company Profitable (AI Drivers & Coaches):**
