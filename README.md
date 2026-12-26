@@ -80,7 +80,7 @@ ets2-config-optimizer/
 
 ## 💾 Ready-to-Play Save Profile (`NexCorePC`)
 
-Every release bundle includes a **clean, ready-to-play savegame (`NexCorePC`)** stripped of any personal World of Trucks credentials — your existing profiles stay untouched:
+Every release bundle includes a **clean, ready-to-play savegame (`NexCorePC`)** — your existing profiles stay untouched:
 
 | What's Included in `NexCorePC` | Details |
 | :--- | :--- |
