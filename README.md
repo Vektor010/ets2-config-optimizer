@@ -88,7 +88,10 @@ Every release bundle includes a **clean, ready-to-play savegame (`NexCorePC`)** 
 | **Map & Dealers** | **389 cities** visited, **389 truck dealers** & **389 recruitment agencies** unlocked |
 | **Garages & Empire** | **237 garages** upgraded to max 5-slot size |
 | **Fleet & Drivers** | **355 max-skill AI drivers** (`10.0`, no trailer lock), **420 tuned trucks** (`0%` wear, top engines + retarders) |
-| **Privacy & Safety** | Zero personal data (`online_user_name: ""`, `online_password: ""`); `install.ps1` backs up your files first |
+| **Safety & Rollback** | Your existing profiles stay untouched; `install.ps1` backs up your files first |
+
+> [!NOTE]
+> **About DLCs:** the configs (graphics, physics, 75% keybindings, audio, radio) work **on any ETS2 installation, even with zero DLCs**, when applied to your own profile. The ready-to-play **`NexCorePC`** savegame (389 cities, 237 garages) requires **the full set of map DLCs** — if you are missing map DLCs, simply apply the configs to your existing profile.
 
 ---
 
