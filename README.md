@@ -4,15 +4,15 @@
 
 # ⚡ ETS2 Ultimate Config // NexCore PC Edition
 
-**Zero-Mod Optimization & Tuning Suite for Euro Truck Simulator 2 (v1.62.4.2)**  
-*64 GB RAM streaming & max draw distance, 180+ km/h keyboard physics, 75% TKL keybindings, engine/turbo audio balance, and 38 verified live radio streams.*
+**Zero-Mod Optimization, Physics & Tuning Suite for Euro Truck Simulator 2**  
+*Universal presets for 16 / 32 / 64 GB RAM & any GPU, max draw distance, 180+ km/h keyboard physics, 75% TKL keybindings, engine/turbo audio balance, and 38 verified live radio streams.*
 
 <br/>
 
 [![English](https://img.shields.io/badge/Language-English-42DDF5?style=for-the-badge&labelColor=080D18)](README.md)
 [![Русский](https://img.shields.io/badge/Язык-Русский-A78BFA?style=for-the-badge&labelColor=080D18)](README.ru.md)
 [![Release](https://img.shields.io/github/v/release/Vektor010/ets2-ultimate-guide?style=for-the-badge&color=43D9A3&labelColor=080D18)](https://github.com/Vektor010/ets2-ultimate-guide/releases/latest)
-[![ETS2](https://img.shields.io/badge/ETS2-v1.62.4.2-568CFF?style=for-the-badge&labelColor=080D18)](#-quick-launch-one-command-for-everyone)
+[![ETS2](https://img.shields.io/badge/ETS2-Zero_Mod_Preset-568CFF?style=for-the-badge&labelColor=080D18)](#-quick-launch-one-command-for-everyone)
 [![License: MIT](https://img.shields.io/badge/License-MIT-568CFF?style=for-the-badge&labelColor=080D18)](LICENSE)
 
 </div>
@@ -65,24 +65,32 @@ ets2-ultimate-guide/
 
 ---
 
-## 🛫 1. Steam Launch Options
+## 🛫 1. Steam Launch Options (For Any PC: 16 / 32 / 64 GB RAM)
 
 Right-click **Euro Truck Simulator 2** in Steam → **Properties → General → Launch Options**, and paste the line matching your RAM:
 
-| System RAM | Launch Options String |
-| :--- | :--- |
-| **64 GB RAM** *(Baseline)* | `-nointro -mm_pool_size 32000 -mm_max_resource_size 90 -mm_max_tmp_buffers_size 1000` |
-| **32 GB RAM** | `-nointro -mm_pool_size 16000 -mm_max_resource_size 90 -mm_max_tmp_buffers_size 1000` |
-| **16 GB RAM** | `-nointro -mm_pool_size 8000 -mm_max_resource_size 90 -mm_max_tmp_buffers_size 1000` |
+| System RAM | Launch Options String | Streaming Buffer (`r_buffer_page_size`) |
+| :--- | :--- | :---: |
+| **16 GB RAM** *(Mid-Range PC)* | `-nointro -mm_pool_size 8000 -mm_max_resource_size 90 -mm_max_tmp_buffers_size 1000` | `"30"` |
+| **32 GB RAM** *(Gaming PC)* | `-nointro -mm_pool_size 16000 -mm_max_resource_size 90 -mm_max_tmp_buffers_size 1000` | `"40"`–`"50"` |
+| **64 GB RAM** *(Enthusiast PC)* | `-nointro -mm_pool_size 32000 -mm_max_resource_size 90 -mm_max_tmp_buffers_size 1000` | `"60"` |
 
 > [!IMPORTANT]
-> When testing **DirectX 12** (`r_device "dx12"`), do **not** add `-rdevice dx11` to Steam Launch Options, otherwise Steam forces DX11.
+> When testing **DirectX 12** (`r_device "dx12"`), do **not** add `-rdevice dx11` to Steam Launch Options, otherwise Steam forces DX11. For older GPUs or mods, `"dx11"` is the most stable choice.
 
 ---
 
 ## 🎨 2. Graphics, Smoothness & Draw Distance (`configs/global/config.cfg`)
 
-Tuned for **2560×1440 (2K)**, **RTX 5080**, and **Ryzen 7 9850X3D**:
+The included `config.cfg` uses high-end settings (**400% scaling**, extended draw distance). Adjust these 4 lines to match your GPU tier:
+
+| PC Tier | Scaling (`r_scale_x` / `r_scale_y`) | Mirror Distance (`r_mirror_view_distance`) | LOD Factors (`g_lod_factor_*`) | Buffer (`r_buffer_page_size`) |
+| :--- | :---: | :---: | :---: | :---: |
+| **16 GB / Mid GPU (1080p)** | `"1"` / `"1"` (**100%**) or `"1"` / `"2"` (**200%**) | `"200"`–`"300"` | `"1.0"` | `"30"` |
+| **32 GB / Upper-Mid GPU (1440p)** | `"1"` / `"2"` (**200%**) or `"1.5"` / `"2"` (**300%**) | `"400"` | `"1.5"` | `"40"`–`"50"` |
+| **64 GB / Flagship GPU (2K/4K)** | `"2"` / `"2"` (**400%**) | `"600"` | `"2.0"` | `"60"` |
+
+### Full Variable Reference:
 
 | Variable | Value | What It Does |
 | :--- | :---: | :--- |
@@ -333,7 +341,7 @@ irm "https://github.com/Vektor010/ets2-ultimate-guide/releases/download/v1.0.0/E
 
 ## 🏷️ Search Tags (Topics & SEO Keywords)
 
-`ets2` · `euro-truck-simulator-2` · `ets2-1-62` · `ets2-config` · `ets2-settings` · `ets2-fps` · `ets2-optimization` · `ets2-stutter-fix` · `ets2-tuning` · `ets2-physics` · `ets2-keyboard` · `ets2-radio` · `live-streams-sii` · `ets2-save-editor` · `75-percent-keyboard` · `truck-simulator` · `scs-software` · `dx12` · `rtx-5080` · `64gb-ram` · `gaming-tweaks` · `powershell` · `windows-11` · `nvidia`
+`ets2` · `euro-truck-simulator-2` · `ets2-config` · `ets2-settings` · `ets2-fps` · `ets2-optimization` · `ets2-stutter-fix` · `ets2-tuning` · `ets2-physics` · `ets2-keyboard` · `ets2-radio` · `live-streams-sii` · `ets2-save-editor` · `75-percent-keyboard` · `truck-simulator` · `scs-software` · `dx12` · `dx11` · `low-end-pc` · `high-end-pc` · `gaming-tweaks` · `powershell` · `windows-11` · `nvidia`
 
 ---
 

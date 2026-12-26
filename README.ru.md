@@ -4,15 +4,15 @@
 
 # ⚡ ETS2 Ultimate Config // NexCore PC Edition
 
-**Полная настройка Euro Truck Simulator 2 (v1.62.4.2) без модов**  
-*Дальность и стриминг под 64 ГБ ОЗУ + RTX 5080, физика под 180+ км/ч на клавиатуре, раскладка для 75% клавиатуры, баланс звука и 38 рабочих радиостанций.*
+**Универсальная настройка Euro Truck Simulator 2 без модов — для любого ПК**  
+*Пресеты под 16 / 32 / 64 ГБ ОЗУ и любую видеокарту, максимальная дальность прорисовки, физика под 180+ км/ч на клавиатуре, раскладка для 75% клавиатуры, баланс звука и 38 рабочих радиостанций.*
 
 <br/>
 
 [![English](https://img.shields.io/badge/Language-English-42DDF5?style=for-the-badge&labelColor=080D18)](README.md)
 [![Русский](https://img.shields.io/badge/Язык-Русский-A78BFA?style=for-the-badge&labelColor=080D18)](README.ru.md)
 [![Release](https://img.shields.io/github/v/release/Vektor010/ets2-ultimate-guide?style=for-the-badge&color=43D9A3&labelColor=080D18)](https://github.com/Vektor010/ets2-ultimate-guide/releases/latest)
-[![ETS2](https://img.shields.io/badge/ETS2-v1.62.4.2-568CFF?style=for-the-badge&labelColor=080D18)](#-быстрый-запуск-одной-командой)
+[![ETS2](https://img.shields.io/badge/ETS2-Zero_Mod_Preset-568CFF?style=for-the-badge&labelColor=080D18)](#-быстрый-запуск-одной-командой)
 [![License: MIT](https://img.shields.io/badge/License-MIT-568CFF?style=for-the-badge&labelColor=080D18)](LICENSE)
 
 </div>
@@ -65,18 +65,32 @@ ets2-ultimate-guide/
 
 ---
 
-## 🛫 1. Параметры запуска Steam
+## 🛫 1. Параметры запуска Steam (для любого ПК: 16 / 32 / 64 ГБ ОЗУ)
 
 Откройте **Steam → Euro Truck Simulator 2 → Свойства → Общие → Параметры запуска** и вставьте строку под вашу оперативную память:
 
-| Объём ОЗУ | Готовая строка запуска |
-| :--- | :--- |
-| **64 ГБ ОЗУ** *(база)* | `-nointro -mm_pool_size 32000 -mm_max_resource_size 90 -mm_max_tmp_buffers_size 1000` |
-| **32 ГБ ОЗУ** | `-nointro -mm_pool_size 16000 -mm_max_resource_size 90 -mm_max_tmp_buffers_size 1000` |
-| **16 ГБ ОЗУ** | `-nointro -mm_pool_size 8000 -mm_max_resource_size 90 -mm_max_tmp_buffers_size 1000` |
+| Объём ОЗУ | Готовая строка запуска | Буфер подгрузки (`r_buffer_page_size`) |
+| :--- | :--- | :---: |
+| **16 ГБ ОЗУ** *(средний ПК)* | `-nointro -mm_pool_size 8000 -mm_max_resource_size 90 -mm_max_tmp_buffers_size 1000` | `"30"` |
+| **32 ГБ ОЗУ** *(игровой ПК)* | `-nointro -mm_pool_size 16000 -mm_max_resource_size 90 -mm_max_tmp_buffers_size 1000` | `"40"`–`"50"` |
+| **64 ГБ ОЗУ** *(топовый ПК)* | `-nointro -mm_pool_size 32000 -mm_max_resource_size 90 -mm_max_tmp_buffers_size 1000` | `"60"` |
 
 > [!IMPORTANT]
-> При использовании экспериментального **DirectX 12** (`r_device "dx12"`) **не вписывайте** `-rdevice dx11` в параметры запуска Steam, иначе Steam принудительно вернёт DX11.
+> При использовании экспериментального **DirectX 12** (`r_device "dx12"`) **не вписывайте** `-rdevice dx11` в параметры запуска Steam, иначе Steam принудительно вернёт DX11. Для старых видеокарт или тяжёлых модов самым стабильным остаётся `"dx11"`.
+
+---
+
+## 🎨 2. Графика, плавность и дальность прорисовки (`configs/global/config.cfg`)
+
+В готовом `config.cfg` включён максимум (**масштаб 400%**, дальность `600`). Подберите эти 4 строки под мощность вашей видеокарты:
+
+| Уровень ПК | Масштаб (`r_scale_x` / `r_scale_y`) | Дальность зеркал (`r_mirror_view_distance`) | Дальность деталей (`g_lod_factor_*`) | Буфер (`r_buffer_page_size`) |
+| :--- | :---: | :---: | :---: | :---: |
+| **16 ГБ / Средняя GPU (FullHD)** | `"1"` / `"1"` (**100%**) или `"1"` / `"2"` (**200%**) | `"200"`–`"300"` | `"1.0"` | `"30"` |
+| **32 ГБ / Предтоп GPU (2K)** | `"1"` / `"2"` (**200%**) или `"1.5"` / `"2"` (**300%**) | `"400"` | `"1.5"` | `"40"`–`"50"` |
+| **64 ГБ / Топовая GPU (2K/4K)** | `"2"` / `"2"` (**400%**) | `"600"` | `"2.0"` | `"60"` |
+
+### Полный список параметров:
 
 ---
 
@@ -339,7 +353,7 @@ irm "https://github.com/Vektor010/ets2-ultimate-guide/releases/download/v1.0.0/E
 
 ## 🏷️ Теги для поиска (Topics & SEO Keywords)
 
-`ets2` · `euro-truck-simulator-2` · `ets2-1-62` · `ets2-config` · `ets2-settings` · `ets2-fps` · `ets2-optimization` · `ets2-stutter-fix` · `ets2-tuning` · `ets2-physics` · `ets2-keyboard` · `ets2-radio` · `live-streams-sii` · `ets2-save-editor` · `75-percent-keyboard` · `truck-simulator` · `scs-software` · `dx12` · `rtx-5080` · `64gb-ram` · `настройка-ets2` · `оптимизация-ets2` · `фпс-ets2` · `радио-ets2` · `тюнинг-ets2` · `физика-ets2` · `конфиг-ets2`
+`ets2` · `euro-truck-simulator-2` · `ets2-config` · `ets2-settings` · `ets2-fps` · `ets2-optimization` · `ets2-stutter-fix` · `ets2-tuning` · `ets2-physics` · `ets2-keyboard` · `ets2-radio` · `live-streams-sii` · `ets2-save-editor` · `75-percent-keyboard` · `truck-simulator` · `scs-software` · `dx12` · `dx11` · `low-end-pc` · `high-end-pc` · `настройка-ets2` · `оптимизация-ets2` · `фпс-ets2` · `радио-ets2` · `тюнинг-ets2` · `физика-ets2` · `конфиг-ets2`
 
 ---
 
