@@ -212,7 +212,7 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 | Part | Recommended Setup | Why |
 | :--- | :--- | :--- |
 | **Cabin** | `Aero` / `Globetrotter XL` | Best aerodynamics above 150 km/h and panoramic windshield. |
-| **Chassis** | **`4×2`** | Lowest weight, fastest acceleration, sharpest highway steering. |
+| **Chassis** | **`6×4`** (or `4×2` for light freight) | Twin rear drive axles — maximum keyboard stability, no rollover, and no twitchy rear/mid-axle steering. |
 | **Engine** | `D17 780 HP` (`d17a780`) | Highest stock horsepower and torque in ETS2. |
 | **Gearbox** | `I-Shift ATO3812G R` (12-spd Overdrive + Retarder) | Hits top speed faster than 16-speed boxes; retarder brakes smoothly via `E`/`Q`. |
 | **Tires** | `315/80` (Runner / Michelin) | High grip & taller rolling circumference for top-end speed. |
@@ -231,7 +231,7 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 | Part | Recommended Setup | Why |
 | :--- | :--- | :--- |
 | **Cabin** | `Highline` | Elevated seating, clean mirror placement, tons of lightbar/tuning slots. |
-| **Chassis** | **`4×2`** (or `6×2/4 Midlift` with axle lifted) | Agile cornering and great stability. |
+| **Chassis** | **`6×4`** (or `6×2/4` with axle lowered on highways) | Confident traction at 180+ km/h without rear-end twitchiness. |
 | **Engine** | `DC16 V8 730 HP` (or `770 HP`) | Iconic V8 sound and strong hill-climbing pull. |
 | **Gearbox** | `Opticruise G33CM R` (with Retarder) | Fast shifts with zero power drop. |
 | **Tires** | `315/80` (Runner / Michelin) | Confident wet-weather grip at 25% rain. |
@@ -250,7 +250,7 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 | Part | Recommended Setup | Why |
 | :--- | :--- | :--- |
 | **Cabin** | `GX` (Top High Roof) | Massive windshield and clean modern digital dash. |
-| **Chassis** | **`4×2`** (or `6×2`) | Avoid `8×4` for everyday driving — it's heavy and sluggish in turns. |
+| **Chassis** | **`6×4`** (for stability) or `4×2` | `6×4` plants the truck on hills and corners; avoid `8×4` for everyday driving — it's too heavy. |
 | **Engine** | `D38 640 HP` (`d3876_471`) | Top MAN powertrain for fast highway cruising. |
 | **Gearbox** | `ZF 12AS3141TO` (12-spd Overdrive; pick `R` at service) | Low cruising RPM and strong highway pull. |
 
@@ -268,7 +268,7 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 | Part | Recommended Setup | Why |
 | :--- | :--- | :--- |
 | **Cabin** | `XG` / `XG+` | Digital mirror cams leave zero blind spots around the A-pillars. |
-| **Chassis** | **`4×2`** | Light, predictable keyboard handling. |
+| **Chassis** | **`6×4`** (or `4×2`) | `6×4` delivers maximum grip and stability; `4×2` if you prefer larger fuel tanks. |
 | **Engine** | `MX-13 530 HP` (`mx13_390`) | Top engine for New Generation DAF. |
 | **Gearbox** | `ZF 12TX2421TD` (upgrade to `R` at service if desired) | Smooth long-haul shifting. |
 
@@ -286,7 +286,7 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 | Part | Recommended Setup | Why |
 | :--- | :--- | :--- |
 | **Cabin** | `Globetrotter XL (l2h3)` | Spacious high-roof cab with great visibility. |
-| **Chassis** | **`4×2`** (or `6×2 Taglift`) | `4×2` for top speed, `Taglift` for versatility. |
+| **Chassis** | **`6×4`** (or `4×2` for pure highway) | Twin drive axles hold the road and prevent tipping in high-speed corners. |
 | **Engine** | `D16G 750 HP` (`d16g750`) | Top engine for classic FH16. |
 | **Gearbox** | `12-spd Overdrive + Retarder` (`12_speed_ret_over` / `ato3512f_r_aso`) | Fast highway pull with smooth retarder braking. |
 | **Tires** | `315/80` (Runner / Michelin) | Reliable high-speed grip. |
@@ -305,7 +305,7 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 | Part | Recommended Setup | Why |
 | :--- | :--- | :--- |
 | **Cabin** | `High Sleeper` | Flat floor, high roof, clean city visibility. |
-| **Chassis** | **`4×2`** (or `6×2/4 Midlift`) | Very responsive keyboard steering. |
+| **Chassis** | **`6×4`** (or `4×2`) | Planted, predictable keyboard handling without steering mid-axles. |
 | **Engine** | `DTI 13 520 HP` (`dti13_520`) | Top Renault T powertrain. |
 | **Gearbox** | `AT2612F R` (`at2612fr`, with Retarder) | 12-speed automated box with retarder. |
 | **Tires** | `315/80` | Confident wet-weather braking. |
@@ -324,7 +324,7 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 | Part | Recommended Setup | Why |
 | :--- | :--- | :--- |
 | **Cabin** | `AS` (Active Space) | Modern aerodynamic flagship cab. |
-| **Chassis** | **`4×2`** | Lightweight and nimble on highways. |
+| **Chassis** | **`6×4`** (or `4×2`) | Maximum highway stability and hill-climb traction with heavy loads. |
 | **Engine** | `XC13 580 HP` (`xc13_580hp`) | Top engine for S-Way. |
 | **Gearbox** | `ZF 12TX2860TD` (pick `R` at service if desired) | Smooth 12-speed automated shifting. |
 | **Tires** | `315/80` | Stable above 150 km/h. |
@@ -339,7 +339,7 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 | Part | Recommended Setup | Why |
 | :--- | :--- | :--- |
 | **Cabin** | `GigaSpace` | Largest and tallest Actros cab. |
-| **Chassis** | **`4×2`** | Best weight-to-speed ratio. |
+| **Chassis** | **`6×4`** | Twin rear drive axles for rock-solid high-speed stability and traction. |
 | **Engine** | `1863 (625 HP)` (`engine_1863`) | Top Actros 2014 engine. |
 | **Gearbox** | `12-spd Retarder` (`12_speed_ret`) | Dependable 12-speed box with built-in retarder. |
 | **Tires** | `315/80` | Predictable cornering and stopping. |

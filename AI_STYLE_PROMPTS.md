@@ -33,10 +33,10 @@
 > Используется для обзора характеристик ПК, пресетов, графики или игровых настроек.
 
 ```text
-Create a futuristic 16:9 dark cyber-slate (#0d1117) telemetry dashboard infographic in RUSSIAN language for [НАЗВАНИЕ ПРОЕКТА / ИГРЫ] with glowing cyan (#00F5FF) and magenta/amber accents. Show a central holographic wireframe of [ОБЪЕКТ В ЦЕНТРЕ, например: 4x2 semi-truck] surrounded by 6 sleek HUD cards with crisp Russian labels:
+Create a futuristic 16:9 dark cyber-slate (#0d1117) telemetry dashboard infographic in RUSSIAN language for [НАЗВАНИЕ ПРОЕКТА / ИГРЫ] with glowing cyan (#00F5FF) and magenta/amber accents. Show a central holographic wireframe of [ОБЪЕКТ В ЦЕНТРЕ, например: 6x4 semi-truck] surrounded by 6 sleek HUD cards with crisp Russian labels:
 1. "[МЕТКА 1, например: МАКС. СКОРОСТЬ 180+ КМ/Ч]"
 2. "[МЕТКА 2, например: ДВИГАТЕЛЬ 780 Л.С.]"
-3. "[МЕТКА 3, например: ШАССИ 4x2 МАНЕВРЕННОСТЬ]"
+3. "[МЕТКА 3, например: ШАССИ 6x4 УСТОЙЧИВОСТЬ]"
 4. "[МЕТКА 4, например: ТОРМОЗ 1.6 / СТАБИЛЬНОСТЬ 0.85]"
 5. "[МЕТКА 5, например: ГРАФИКА 2K / 400% МАСШТАБ]"
 6. "[МЕТКА 6, например: 38 РАДИОСТАНЦИЙ]"
@@ -71,11 +71,11 @@ Clean modern tech infographic style, sharp readable Russian Cyrillic text, no ga
 > Идеально для разбора конкретных моделей, железа, наушников, девайсов или тюнинга.
 
 ```text
-Create a sleek 16:9 dark cyber-slate (#0d1117) technical callout blueprint illustration of a [МОДЕЛЬ, например: Volvo FH Aero 2024 4x2 semi-truck] in side-three-quarter view with partial X-ray drivetrain cutaway and glowing cyan (#00F5FF) and amber/magenta arrows pointing to components with clean Russian labels:
+Create a sleek 16:9 dark cyber-slate (#0d1117) technical callout blueprint illustration of a [МОДЕЛЬ, например: Volvo FH Aero 2024 6x4 semi-truck] in side-three-quarter view with partial X-ray drivetrain cutaway and glowing cyan (#00F5FF) and amber/magenta arrows pointing to components with clean Russian labels:
 - "[Узел 1: Кабина Aero / Globetrotter XL]"
 - "[Узел 2: Двигатель D17 780 л.с.]"
 - "[Узел 3: КПП 12-ст. Overdrive + Ретардер]"
-- "[Узел 4: Шасси 4x2]"
+- "[Узел 4: Шасси 6x4]"
 - "[Узел 5: Шины 315/80]"
 Ultra-clean tech diagram style, sharp readable Russian Cyrillic text, no garbled letters.
 ```
