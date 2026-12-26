@@ -4,15 +4,15 @@
 
 # ⚡ ETS2 Ultimate Config // NexCore PC Edition
 
-**Универсальная настройка Euro Truck Simulator 2 без модов — для любого ПК**  
-*Пресеты под 16 / 32 / 64 ГБ ОЗУ и любую видеокарту, максимальная дальность прорисовки, физика под 180+ км/ч на клавиатуре, раскладка для 75% клавиатуры, баланс звука и 38 рабочих радиостанций.*
+**Оптимизация, физика, тюнинг и готовый прокачанный сейв для Euro Truck Simulator 2 (без модов)**  
+*Универсальные пресеты под 16 / 32 / 64 ГБ ОЗУ, физика под 180+ км/ч на клавиатуре, раскладка для 75% клавиатуры, 38 радиостанций и чистый профиль-сейв `NexCorePC` (389 городов, 237 гаражей, 355 водителей, 1.99 млрд).*
 
 <br/>
 
 [![English](https://img.shields.io/badge/Language-English-42DDF5?style=for-the-badge&labelColor=080D18)](README.md)
 [![Русский](https://img.shields.io/badge/Язык-Русский-A78BFA?style=for-the-badge&labelColor=080D18)](README.ru.md)
 [![Release](https://img.shields.io/github/v/release/Vektor010/ets2-config-optimizer?style=for-the-badge&color=43D9A3&labelColor=080D18)](https://github.com/Vektor010/ets2-config-optimizer/releases/latest)
-[![ETS2](https://img.shields.io/badge/ETS2-Zero_Mod_Preset-568CFF?style=for-the-badge&labelColor=080D18)](#-быстрый-запуск-одной-командой)
+[![Savegame](https://img.shields.io/badge/Готовый_сейв-NexCorePC-FF2E93?style=for-the-badge&labelColor=080D18)](#-готовый-прокачанный-сейв-nexcorepc)
 [![License: MIT](https://img.shields.io/badge/License-MIT-568CFF?style=for-the-badge&labelColor=080D18)](LICENSE)
 
 </div>
@@ -75,6 +75,20 @@ ets2-config-optimizer/
         ├── config_local.cfg           # Тормоз 1.6, звук мотора/турбины/радио
         └── controls.sii               # Раскладка 75% клавиатуры (без Numpad)
 ```
+
+---
+
+## 💾 Готовый прокачанный сейв (`NexCorePC`)
+
+В каждом архиве релиза лежит **чистый готовый профиль-сохранение `NexCorePC`** — ваши старые профили остаются нетронутыми, а вы сразу получаете готовую империю:
+
+| Что внутри сейва `NexCorePC` | Подробности |
+| :--- | :--- |
+| **Деньги и уровень** | `1 999 999 999` на счету, максимальные навыки, `200 000` автобусного опыта (Coaches DLC) |
+| **Карта и автосалоны** | Открыто **389 городов**, **389 автосалонов** и **389 кадровых агентств** |
+| **Гаражи и компания** | Все **237 гаражей** куплены и расширены до максимума (5 мест) |
+| **Автопарк и водители** | **355 водителей** с рейтингом `10.0` (без привязки к прицепам), **420 тягачей** (`0%` износа, топ-моторы и ретардеры) |
+| **Приватность и откат** | Личные данные и логины World of Trucks удалены; `install.ps1` перед установкой сохраняет бэкап |
 
 ---
 
@@ -378,7 +392,7 @@ irm "https://github.com/Vektor010/ets2-config-optimizer/releases/download/v1.0.0
 
 ## 🏷️ Теги для поиска (Topics & SEO Keywords)
 
-`ets2` · `euro-truck-simulator-2` · `ets2-config` · `ets2-settings` · `ets2-fps` · `ets2-optimization` · `ets2-stutter-fix` · `ets2-tuning` · `ets2-physics` · `ets2-keyboard` · `ets2-radio` · `live-streams-sii` · `ets2-save-editor` · `75-percent-keyboard` · `truck-simulator` · `scs-software` · `dx12` · `dx11` · `low-end-pc` · `high-end-pc` · `настройка-ets2` · `оптимизация-ets2` · `фпс-ets2` · `радио-ets2` · `тюнинг-ets2` · `физика-ets2` · `конфиг-ets2`
+`ets2` · `euro-truck-simulator-2` · `ets2-save` · `ets2-savegame` · `ets2-save-profile` · `ets2-money-save` · `ets2-config` · `ets2-settings` · `ets2-fps` · `ets2-optimization` · `ets2-stutter-fix` · `ets2-tuning` · `ets2-physics` · `ets2-keyboard` · `ets2-radio` · `live-streams-sii` · `ets2-save-editor` · `75-percent-keyboard` · `truck-simulator` · `scs-software` · `dx12` · `dx11` · `low-end-pc` · `high-end-pc` · `сейв-ets2` · `сохранение-ets2` · `профиль-ets2` · `настройка-ets2` · `оптимизация-ets2` · `фпс-ets2` · `радио-ets2` · `тюнинг-ets2` · `физика-ets2` · `конфиг-ets2`
 
 ---
 
