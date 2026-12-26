@@ -299,10 +299,16 @@ Click any truck below to view the exact recommended build (**Cabin, Chassis, Eng
 | **Tires** | `315/80` | Predictable cornering and stopping. |
 
 </details>
-3. **How to Keep Your Company Profitable (AI Drivers & Coaches):**
-   - **Max Driver Skills:** Focus on `Long Distance`, `High-Value`, `Fragile`, `Just-in-Time`, and `ADR` so drivers never lose money on wages/tolls.
-   - **Don't Lock AI Drivers to Specialized Trailers:** Leave AI trucks without personal trailers so they always find profitable return cargo in both directions.
-   - **Coaches DLC (2026):** Bus/coach profits depend on `bus_experience_points`, smooth driving (passenger comfort), and sticking to the timetable.
+
+<br/>
+
+### 💰 How to Keep Your Company Profitable (AI Drivers & Coaches)
+
+| Business Rule | Why It Matters |
+| :--- | :--- |
+| **Max Driver Skills (`10.0`)** | Focus on `Long Distance`, `High-Value`, `Fragile`, `Just-in-Time`, and `ADR` so drivers never lose money on wages or tolls. |
+| **No Personal Trailers for AI** | Leaving AI trucks without specialized trailers ensures they always find profitable return cargo in both directions. |
+| **Coaches DLC (2026)** | Bus/coach profits depend on `bus_experience_points`, smooth driving (passenger comfort), and sticking to the timetable. |
 
 ### One-Click Install (Windows PowerShell)
 
