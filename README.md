@@ -375,6 +375,7 @@ irm "https://github.com/Vektor010/ets2-config-optimizer/releases/download/v1.0.0
 - **Crashes or artifacts on DirectX 12:** change `uset r_device "dx12"` back to `uset r_device "dx11"` in `config.cfg`.
 - **Truck tips over on keyboard steering:** make sure you installed `configs/profile/` (`g_truck_stability "0.85"`, `g_trailer_stability "0.85"`, `c_asteersens 2.500000`).
 - **Radio stations not playing:** in the in-game Radio screen, do **not** click *"Update From Internet"* (it overwrites `live_streams.sii`). Simply pick a station from the list or cycle with `PgUp` / `PgDn`.
+- **Menu & UI animations spin too fast:** with V-Sync disabled (`r_vsync "0"`), uncapped FPS in menus speeds up the background truck camera and UI transitions. Our presets cap this via `uset t_limit_fps "120"`–`"144"`, and you can adjust it in `config.cfg` to match your monitor refresh rate (e.g., `"60"` or `"120"`).
 
 ---
 
