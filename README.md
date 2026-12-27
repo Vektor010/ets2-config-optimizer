@@ -181,10 +181,10 @@ Steering sensitivity: `c_rsteersens 0.55`, non-linearity: `c_asteersens 2.50`.
 
 ---
 
-## 🔊 5. Audio Balance & 22 Verified MP3 Radio Streams
+## 🔊 5. Audio Balance & 40 Verified MP3 Radio Streams
 
 - **Cabin Audio (`config_local.cfg`):** Engine `0.50`, Turbo `0.55`, Exhaust `0.45`, Radio `0.50`.
-- **22 Verified Live Streams (100% HTTP MP3, no broken `.aacp`):** Europa Plus, Dorognoe Radio, Russkoe Radio, DFM, Radio Maximum, Nashe Radio, Nashe Rock, Retro FM, Radio Shanson, Radio Jazz, Monte Carlo, Hit FM, Radio Ultra, Novoe Radio, Silver Rain, Komsomolskaya Pravda, Kommersant FM, Mayak, Vesti FM, Radio Rossii, TruckersFM, Simulator Radio.
+- **40 Verified Live Streams (100% HTTP MP3, zero broken `.aacp`):** Europa Plus, Dorognoe Radio (+ Dance), Russkoe Radio, DFM, Radio Record, Radio Maximum, Nashe Radio (+ Rock), Retro FM, Radio Shanson, Radio Jazz, Monte Carlo, Hit FM, Radio Ultra, Novoe Radio, Silver Rain, Yunost, Yalta FM, KP, Kommersant FM, Mayak, Vesti FM, Radio Rossii, TruckersFM, Simulator Radio, and 14 `181.fm` channels (Highway 181, Rock, Hard Rock, 80s, 90s, EDM, Hip-Hop, Chill).
 
 ---
 

@@ -181,10 +181,10 @@ ets2-config-optimizer/
 
 ---
 
-## 🔊 5. Звук и 22 проверенные MP3-радиостанции (`config_local.cfg` + `live_streams.sii`)
+## 🔊 5. Звук и 40 проверенных MP3-радиостанций (`config_local.cfg` + `live_streams.sii`)
 
 - **Громкость в кабине:** двигатель `0.50`, турбина `0.55`, выхлоп `0.45`, радио `0.50`.
-- **22 проверенные онлайн-радиостанции (только совместимый HTTP MP3, без `.aacp`):** Europa Plus, Дорожное радио, Русское Радио, DFM, Radio Maximum, Наше Радио, Наше Радио / Рок, Ретро ФМ, Радио Шансон, Radio Jazz, Monte Carlo, Hit FM, Radio Ultra, Новое Радио, Серебряный Дождь, Комсомольская Правда, Коммерсантъ FM, Маяк, Вести FM, Радио России, TruckersFM, Simulator Radio.
+- **40 проверенных онлайн-радиостанций (100% HTTP MP3, без `.aacp`):** Europa Plus, Дорожное радио (+ Танцпол), Русское Радио, DFM, Radio Record, Radio Maximum, Наше Радио (+ Рок), Ретро ФМ, Радио Шансон, Radio Jazz, Monte Carlo, Hit FM, Radio Ultra, Новое Радио, Серебряный Дождь, Юность (ЮFM), Ялта FM, КП, Коммерсантъ FM, Маяк, Вести FM, Радио России, TruckersFM, Simulator Radio и 14 каналов `181.fm` (Highway 181, Rock, Hard Rock, 80s, 90s, EDM, Hip-Hop, Chill).
 
 ---
 
