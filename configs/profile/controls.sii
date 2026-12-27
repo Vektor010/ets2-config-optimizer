@@ -590,7 +590,7 @@ input_config : _nameless.5.0519.3d18 {
  config_lines[584]: "mix adj_mirrors `keyboard.key2?0 | semantical.adj_mirrors?0`"
  config_lines[585]: "mix adj_lights `keyboard.key3?0 | semantical.adj_lights?0`"
  config_lines[586]: "mix adj_uimirror `keyboard.key4?0 | semantical.adj_uimirror?0`"
- config_lines[587]: "mix chat_act `keyboard.y?0 | semantical.chat_act?0`"
+ config_lines[587]: "mix chat_act `keyboard.backslash?0 | semantical.chat_act?0`"
  config_lines[588]: "mix quick_chat `modifier(shift_only, keyboard.y?0) | semantical.quick_chat?0`"
  config_lines[589]: "mix cycl_zoom `keyboard.tab?0 | semantical.cycl_zoom?0`"
  config_lines[590]: "mix name_tags `keyboard.z?0 | semantical.name_tags?0`"
