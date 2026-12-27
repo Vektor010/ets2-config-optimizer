@@ -137,7 +137,7 @@ All 3 release presets are tuned around real-world GPU/CPU benchmarks (2025–202
 | `r_dof` / `g_bloom` | `"0"` / `"0.35"` | Removes distant depth-of-field blur and excessive headlight glare. |
 | `r_vsync` | `"0"` | Lower input latency (FPS cap `300`). |
 | `g_traffic` | `"1.5"` | Lively traffic without CPU bottlenecks (`1.0` / `1.2` / `1.5` across tiers). |
-| `g_developer` / `g_console` | `"1"` / `"1"` | Enables developer console (`~`) and freecam (`0`, teleport `F9`). |
+| `g_developer` / `g_console` | `"1"` / `"1"` | Enables developer console (`~`) and freecam (`0`, teleport `Ctrl + F9`). |
 | `g_convoy_allow_load` / `g_max_convoy_size` | `"1"` / `"128"` | Enables 128-player Convoy support. |
 | `g_save_format` | `"2"` | Writes new saves in plain-text format. |
 
@@ -177,14 +177,14 @@ Steering sensitivity: `c_rsteersens 0.55`, non-linearity: `c_asteersens 2.50`.
 | Cruise Control (`Toggle` / `+5` / `-5`) | **`C`** / **`=`** / **`-`** | Radio (`Menu` / `Stations`) | **`Shift + R`** / **`PgUp`**, **`PgDn`** |
 | Left Window (`Open` / `Close`) | **`Home`** / **`End`** | Right Window (`Open` / `Close`) | **`Shift + Home`** / **`Shift + End`** |
 | Air Suspension (`Front` / `Rear` / `Reset`) | **`Ctrl + ↑/↓`** / **`Alt + ↑/↓`** / **`Ctrl + End`** | Park Brake / Hazards / Engine Brake | **`Space`** / **`F`** / **`B`** |
-| Lights / High Beam / Wipers | **`L`** / **`K`** / **`P`** | Freecam (`0`) Move & Teleport | **Arrow Keys**, **`F9`** |
+| Lights / High Beam / Wipers | **`L`** / **`K`** / **`P`** | Freecam (`0`) Move & Teleport | **Arrow Keys**, **`Ctrl + F9`** |
 
 ---
 
-## 🔊 5. Audio Balance & 38 Live Radio Streams
+## 🔊 5. Audio Balance & 22 Verified MP3 Radio Streams
 
 - **Cabin Audio (`config_local.cfg`):** Engine `0.50`, Turbo `0.55`, Exhaust `0.45`, Radio `0.50`.
-- **38 Verified Live Streams (`configs/global/live_streams.sii`):** Europa Plus, Radio Record (+ Trancemission, Megamix, Deep, Dubstep, Trap, Phonk, Synthwave, Lo-Fi, Chill House, Rock, 80s, 90s, 00s, Russian Mix, Pirate Station, Gop FM, Pump), DFM, Hit FM, Monte Carlo, Retro FM, Nashe Radio, Radio Maximum, Radio Ultra, Radio Jazz, Shanson, TruckersFM, Simulator Radio, and more.
+- **22 Verified Live Streams (100% HTTP MP3, no broken `.aacp`):** Europa Plus, Dorognoe Radio, Russkoe Radio, DFM, Radio Maximum, Nashe Radio, Nashe Rock, Retro FM, Radio Shanson, Radio Jazz, Monte Carlo, Hit FM, Radio Ultra, Novoe Radio, Silver Rain, Komsomolskaya Pravda, Kommersant FM, Mayak, Vesti FM, Radio Rossii, TruckersFM, Simulator Radio.
 
 ---
 
