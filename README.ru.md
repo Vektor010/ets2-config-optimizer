@@ -181,10 +181,10 @@ ets2-config-optimizer/
 
 ---
 
-## 🔊 5. Звук и 50 проверенных MP3-радиостанций (`config_local.cfg` + `live_streams.sii`)
+## 🔊 5. Звук и 52 российские MP3-радиостанции (`config_local.cfg` + `live_streams.sii`)
 
 - **Громкость в кабине:** двигатель `0.50`, турбина `0.55`, выхлоп `0.45`, радио `0.50`.
-- **50 проверенных онлайн-радиостанций (100% HTTP MP3, 40 РФ + 10 дальнобойных):** Europa Plus, Дорожное радио (+ Танцпол), Русское Радио, DFM, Radio Record, **STUDIO 21**, **Рэп (Русский / Английский / Общий)**, Radio Maximum, Наше Радио (+ Рок), Radio Ultra, Радио Шансон, Маруся ФМ, Радио Дача, Радио Ваня, Питер FM, Новое Радио, Hit FM, RUSHITS, Mixadance FM, Юность (ЮFM), Ялта FM, Ретро ФМ, Радио 7, Eldoradio, Monte Carlo, Radio Jazz, Серебряный Дождь, Relax FM (Chillout / Smooth Jazz), 101.ru Trance, Vladivostok FM, КП, Коммерсантъ FM, Маяк, Вести FM, Радио России, TruckersFM, Simulator Radio и `181.fm`.
+- **52 проверенные российские радиостанции (100% HTTP MP3, без зарубежных и `.aacp`):** Europa Plus, Дорожное радио (+ Танцпол), Русское Радио, DFM, Radio Record, **STUDIO 21**, **Рэп (Русский / Общий / Биты)**, **кастомные (`Made In Russia Dance`, `Anon.FM`, `Alyaxen`, `SpaceSynth.Ru`, `Vladivostok FM`, `1000 HITS`)**, Radio Maximum, Наше Радио (+ Рок), Radio Ultra, **ROCK FM (Heavy, 80s, 90s, 00s)**, Радио Шансон, Маруся ФМ, Радио Дача, Радио Ваня, Питер FM, Новое Радио, Hit FM, RUSHITS, Mixadance FM, Юность (ЮFM), Ялта FM, Ретро ФМ, Радио 7, Eldoradio, Monte Carlo, Radio Jazz, Серебряный Дождь, Relax FM, 101.ru Trance, КП, Коммерсантъ FM, Говорит Москва, Звезда, Маяк, Вести FM, Радио России.
 
 ---
 

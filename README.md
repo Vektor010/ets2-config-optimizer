@@ -181,10 +181,10 @@ Steering sensitivity: `c_rsteersens 0.55`, non-linearity: `c_asteersens 2.50`.
 
 ---
 
-## 🔊 5. Audio Balance & 50 Verified MP3 Radio Streams
+## 🔊 5. Audio Balance & 52 Russian MP3 Radio Streams
 
 - **Cabin Audio (`config_local.cfg`):** Engine `0.50`, Turbo `0.55`, Exhaust `0.45`, Radio `0.50`.
-- **50 Verified Live Streams (100% HTTP MP3 — 40 Russian + 10 Trucking/US):** Europa Plus, Dorognoe Radio (+ Dance), Russkoe Radio, DFM, Radio Record, STUDIO 21 (Rap), Russian Rap / Hip-Hop, Radio Maximum, Nashe Radio (+ Rock), Radio Ultra, Radio Shanson, Marusya FM, Radio Dacha, Radio Vanya, Piter FM, Novoe Radio, Hit FM, RUSHITS, Mixadance FM, Yunost, Yalta FM, Retro FM, Radio 7, Eldoradio, Monte Carlo, Radio Jazz, Silver Rain, Relax FM, 101.ru Trance, Vladivostok FM, KP, Kommersant FM, Mayak, Vesti FM, Radio Rossii, TruckersFM, Simulator Radio, and `181.fm`.
+- **52 Verified Russian Live Streams (100% HTTP MP3, zero `.aacp`):** Europa Plus, Dorognoe Radio (+ Dance), Russkoe Radio, DFM, Radio Record, STUDIO 21 (Rap), Russian Rap / Beats, Custom Streams (`Made In Russia Dance`, `Anon.FM`, `Alyaxen`, `SpaceSynth.Ru`, `Vladivostok FM`, `1000 HITS`), Radio Maximum, Nashe Radio (+ Rock), Radio Ultra, ROCK FM (Heavy, 80s, 90s, 00s), Radio Shanson, Marusya FM, Radio Dacha, Radio Vanya, Piter FM, Novoe Radio, Hit FM, RUSHITS, Mixadance FM, Yunost, Yalta FM, Retro FM, Radio 7, Eldoradio, Monte Carlo, Radio Jazz, Silver Rain, Relax FM, 101.ru Trance, KP, Kommersant FM, Govorit Moskva, Zvezda, Mayak, Vesti FM, Radio Rossii.
 
 ---
 
