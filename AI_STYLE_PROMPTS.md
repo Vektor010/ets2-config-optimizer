@@ -21,7 +21,7 @@
 
 1. **Единый фон:** `dark cyber-slate background (#0d1117)` с тонкой технической сеткой.
 2. **Три фирменных неона:** циановый `#00F5FF`, пурпурный/маджента `#FF00E5` и янтарный/оранжевый `#F59E0B`.
-3. **Формат:** всегда `16:9 widescreen`.
+3. **Формат и единые плашки:** всегда `16:9 widescreen`. Все сноски на чертежах обязательно заключаются в **тёмные полупрозрачные скруглённые HUD-плашки (`#111822`) с тонкой неоновой рамкой/уголками** (никакого «голого» текста поверх сетки).
 4. **Чистая кириллица без «каши»:** все русские надписи бери в **двойные кавычки**, делай по **2–4 слова** на блок и добавляй в конец промта:
    `sharp readable Russian Cyrillic text, no garbled letters`.
 5. **Обязательно 2 языковые версии (`-ru.jpg` и `-en.jpg`):** любые картинки с текстом (инфографика, клавиатура, чертежи со стрелками) генерируй в двух экземплярах — на русском для `README.ru.md` и на английском для `README.md`, чтобы иностранная аудитория всё понимала.
@@ -68,16 +68,21 @@ Clean modern tech infographic style, sharp readable Russian Cyrillic text, no ga
 
 ## 📐 3. Чертёж-рентген со стрелками (Blueprint Callout) (`truck-*.jpg`)
 
-> Идеально для разбора конкретных моделей, железа, наушников, девайсов или тюнинга.
+> Идеально для разбора конкретных моделей, железа, наушников, девайсов или тюнинга. **Единый стандарт оформления:** одинаковые тёмные HUD-плашки с угловыми скобками и тонкими линиями-указателями.
 
 ```text
-Create a sleek 16:9 dark cyber-slate (#0d1117) technical callout blueprint illustration of a [МОДЕЛЬ, например: Volvo FH Aero 2024 6x4 semi-truck] in side-three-quarter view with partial X-ray drivetrain cutaway and glowing cyan (#00F5FF) and amber/magenta arrows pointing to components with clean Russian labels:
-- "[Узел 1: Кабина Aero / Globetrotter XL]"
-- "[Узел 2: Двигатель D17 780 л.с.]"
-- "[Узел 3: КПП 12-ст. Overdrive + Ретардер]"
-- "[Узел 4: Шасси 6x4]"
-- "[Узел 5: Шины 315/80]"
-Ultra-clean tech diagram style, sharp readable Russian Cyrillic text, no garbled letters.
+Create a sleek 16:9 dark cyber-slate (#0d1117) technical callout blueprint illustration with subtle grid lines and minimalist HUD corner framing. Show a [МОДЕЛЬ, например: Volvo FH Aero 2024 6x4 semi-truck] in consistent side-three-quarter view with partial cyan/amber X-ray drivetrain cutaway.
+
+Strict layout & uniform callout style:
+- Top-left HUD title block: "[НАЗВАНИЕ МОДЕЛИ]" and subtitle "SPECIFICATION // TECHNICAL BLUEPRINT"
+- Every component label MUST be enclosed inside an identical dark semi-transparent (#111822, 85% opacity) rounded HUD pill badge with a crisp 1px glowing border and small corner brackets — NEVER floating plain text:
+  - Cyan (#00F5FF) badge & thin arrow: "[Кабина: Aero / Globetrotter XL]"
+  - Amber (#F59E0B) badge & thin arrow: "[Двигатель: D17 780 л.с.]"
+  - Amber (#F59E0B) badge & thin arrow: "[КПП: 12-ст. Overdrive + Ретардер]"
+  - Cyan (#00F5FF) badge & thin arrow: "[Шасси: 6x4 (макс. устойчивость)]"
+  - Cyan (#00F5FF) badge & thin arrow: "[Шины: 315/70 (или 315/80)]"
+- Connect each badge to the exact part with a thin straight/angled leader line ending in a small glowing dot.
+Ultra-clean consistent tech diagram series style, crisp geometric sans-serif white text, sharp readable Russian Cyrillic text, no garbled letters.
 ```
 
 ---
