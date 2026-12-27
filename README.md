@@ -150,8 +150,8 @@ Built for **high-speed (150–180+ km/h) keyboard driving**:
 | Category | Settings | Behavior |
 | :--- | :--- | :--- |
 | **Braking** | `g_brake_intensity "1.6"` | Strong stopping power for high speeds and traffic lights. |
-| **Stability** | `g_truck_stability "0.85"`, `g_trailer_stability "0.85"` | Prevents tipping during sharp `A`/`D` taps at highway speeds. |
-| **Suspension** | `g_suspension_stiffness "0.85"`, `g_cabin_suspension_stiffness "0.5"`, `g_driveshaft_torque "0.05"` | Firm, planted chassis with minimal body roll. |
+| **Stability** | `g_truck_stability "1.0"`, `g_trailer_stability "1.0"` | Maximum stability — prevents tipping during sharp `A`/`D` taps at highway speeds. |
+| **Suspension** | `g_suspension_stiffness "0.9"`, `g_cabin_suspension_stiffness "0.65"`, `g_driveshaft_torque "0.05"` | Firm, planted chassis with minimal body roll. |
 | **Transmission** | `g_adaptive_shift "1.0"` | Power-mode AT — holds gears longer for maximum launch & acceleration. |
 | **Keyboard Essentials** | `g_abs "1"`, `g_anti_slip "1"`, `g_hill_brake_assist "1"` | Prevents wheel lockup on `1.6` brakes, stops wheelspin at `780 HP`, holds hills. |
 | **Convenience** | `g_blinker_auto_off "1"`, `g_engine_start_auto "1"`, `g_cam_steering "0"` | Auto-cancel blinkers, auto-start on throttle, fixed camera angle. |
@@ -168,7 +168,7 @@ Built for **high-speed (150–180+ km/h) keyboard driving**:
 
 </div>
 
-Steering sensitivity: `c_rsteersens 0.55`, non-linearity: `c_asteersens 2.50`.
+Steering sensitivity: `c_rsteersens 0.25`, non-linearity: `c_steer_func 0.55`, auto-return: `c_asteersens 3.00`.
 
 | Action | Key | Action | Key |
 | :--- | :---: | :--- | :---: |
@@ -178,6 +178,7 @@ Steering sensitivity: `c_rsteersens 0.55`, non-linearity: `c_asteersens 2.50`.
 | Left Window (`Open` / `Close`) | **`Home`** / **`End`** | Right Window (`Open` / `Close`) | **`Shift + Home`** / **`Shift + End`** |
 | Air Suspension (`Front` / `Rear` / `Reset`) | **`Ctrl + ↑/↓`** / **`Alt + ↑/↓`** / **`Ctrl + End`** | Park Brake / Hazards / Engine Brake | **`Space`** / **`F`** / **`B`** |
 | Lights / High Beam / Wipers | **`L`** / **`K`** / **`P`** | Freecam (`0`) Move & Teleport | **Arrow Keys**, **`Ctrl + F9`** |
+| Convoy Chat / Quick Phrases | **`\`** / **`Shift + Y`** | Left / Right Blinkers | **`[`** / **`]`** |
 
 ---
 
