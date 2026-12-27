@@ -174,17 +174,17 @@ Steering sensitivity: `c_rsteersens 0.55`, non-linearity: `c_asteersens 2.50`.
 | :--- | :---: | :--- | :---: |
 | Throttle / Brake / Steer | **`W`** **`S`** **`A`** **`D`** | Engine Start / Stop | **`R`** |
 | Retarder (`+` / `−`) | **`E`** / **`Q`** | Attach Trailer / Lift Axle | **`T`** / **`U`** |
-| Cruise Control (`Toggle` / `+5` / `-5`) | **`C`** / **`=`** / **`-`** | Radio (`Menu` / `Stations` / `Volume`) | **`Shift + R`** / **`PgUp`**, **`PgDn`** / **`Shift + PgUp/PgDn`** |
+| Cruise Control (`Toggle` / `+5` / `-5`) | **`C`** / **`=`** / **`-`** | Radio (`Menu` / `Play-Stop` / `Stations` / `Volume`) | **`Shift + R`** / **`Del`** / **`PgUp`**, **`PgDn`** / **`Shift + PgUp/PgDn`** |
 | Left Window (`Open` / `Close`) | **`Home`** / **`End`** | Right Window (`Open` / `Close`) | **`Shift + Home`** / **`Shift + End`** |
 | Air Suspension (`Front` / `Rear` / `Reset`) | **`Ctrl + ↑/↓`** / **`Alt + ↑/↓`** / **`Ctrl + End`** | Park Brake / Hazards / Engine Brake | **`Space`** / **`F`** / **`B`** |
 | Lights / High Beam / Wipers | **`L`** / **`K`** / **`P`** | Freecam (`0`) Move & Teleport | **Arrow Keys**, **`Ctrl + F9`** |
 
 ---
 
-## 🔊 5. Audio Balance & 40 Verified MP3 Radio Streams
+## 🔊 5. Audio Balance & 50 Verified MP3 Radio Streams
 
 - **Cabin Audio (`config_local.cfg`):** Engine `0.50`, Turbo `0.55`, Exhaust `0.45`, Radio `0.50`.
-- **40 Verified Live Streams (100% HTTP MP3, zero broken `.aacp`):** Europa Plus, Dorognoe Radio (+ Dance), Russkoe Radio, DFM, Radio Record, Radio Maximum, Nashe Radio (+ Rock), Retro FM, Radio Shanson, Radio Jazz, Monte Carlo, Hit FM, Radio Ultra, Novoe Radio, Silver Rain, Yunost, Yalta FM, KP, Kommersant FM, Mayak, Vesti FM, Radio Rossii, TruckersFM, Simulator Radio, and 14 `181.fm` channels (Highway 181, Rock, Hard Rock, 80s, 90s, EDM, Hip-Hop, Chill).
+- **50 Verified Live Streams (100% HTTP MP3 — 40 Russian + 10 Trucking/US):** Europa Plus, Dorognoe Radio (+ Dance), Russkoe Radio, DFM, Radio Record, STUDIO 21 (Rap), Russian Rap / Hip-Hop, Radio Maximum, Nashe Radio (+ Rock), Radio Ultra, Radio Shanson, Marusya FM, Radio Dacha, Radio Vanya, Piter FM, Novoe Radio, Hit FM, RUSHITS, Mixadance FM, Yunost, Yalta FM, Retro FM, Radio 7, Eldoradio, Monte Carlo, Radio Jazz, Silver Rain, Relax FM, 101.ru Trance, Vladivostok FM, KP, Kommersant FM, Mayak, Vesti FM, Radio Rossii, TruckersFM, Simulator Radio, and `181.fm`.
 
 ---
 
