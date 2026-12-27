@@ -174,7 +174,7 @@ Steering sensitivity: `c_rsteersens 0.55`, non-linearity: `c_asteersens 2.50`.
 | :--- | :---: | :--- | :---: |
 | Throttle / Brake / Steer | **`W`** **`S`** **`A`** **`D`** | Engine Start / Stop | **`R`** |
 | Retarder (`+` / `−`) | **`E`** / **`Q`** | Attach Trailer / Lift Axle | **`T`** / **`U`** |
-| Cruise Control (`Toggle` / `+5` / `-5`) | **`C`** / **`=`** / **`-`** | Radio (`Menu` / `Stations`) | **`Shift + R`** / **`PgUp`**, **`PgDn`** |
+| Cruise Control (`Toggle` / `+5` / `-5`) | **`C`** / **`=`** / **`-`** | Radio (`Menu` / `Stations` / `Volume`) | **`Shift + R`** / **`PgUp`**, **`PgDn`** / **`Shift + PgUp/PgDn`** |
 | Left Window (`Open` / `Close`) | **`Home`** / **`End`** | Right Window (`Open` / `Close`) | **`Shift + Home`** / **`Shift + End`** |
 | Air Suspension (`Front` / `Rear` / `Reset`) | **`Ctrl + ↑/↓`** / **`Alt + ↑/↓`** / **`Ctrl + End`** | Park Brake / Hazards / Engine Brake | **`Space`** / **`F`** / **`B`** |
 | Lights / High Beam / Wipers | **`L`** / **`K`** / **`P`** | Freecam (`0`) Move & Teleport | **Arrow Keys**, **`Ctrl + F9`** |

@@ -1,4 +1,4 @@
-SiiNunit
+﻿SiiNunit
 {
 live_stream_def : .live_streams {
  stream_data: 40
@@ -6,7 +6,7 @@ live_stream_def : .live_streams {
  stream_data[1]: "http://dorognoe.hostingradio.ru:8000/radio|Дорожное радио|Hits|RU|128|1"
  stream_data[2]: "http://rusradio.hostingradio.ru/rusradio128.mp3|Русское Радио|Pop|RU|128|1"
  stream_data[3]: "http://dfm.hostingradio.ru/dfm128.mp3|DFM|Dance|RU|128|1"
- stream_data[4]: "http://free.radioheart.ru:8000/RH52343|Radio Record|Dance / EDM|RU|128|1"
+ stream_data[4]: "http://radiorecord.hostingradio.ru/rr_spb|Radio Record|Dance / EDM|RU|128|1"
  stream_data[5]: "http://maximum.hostingradio.ru/maximum128.mp3|Radio Maximum|Rock|RU|128|1"
  stream_data[6]: "http://nashe1.hostingradio.ru/nashe-128.mp3|Наше Радио|Rock|RU|128|1"
  stream_data[7]: "http://nashe1.hostingradio.ru/rock-128.mp3|Наше Радио / Рок|Rock|RU|128|0"
